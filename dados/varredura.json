@@ -1,33 +1,10 @@
 {
- "gerado_em": "2026-11-27T15:39",
+ "gerado_em": "2026-11-28T14:20",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-surubim-pe-abre-processo-seletivo-para-a-secretaria-de-saude",
-   "titulo": "Prefeitura de Surubim - PE abre processo seletivo para a Secretaria de Saúde",
-   "orgao": "Prefeitura de Surubim",
-   "vagas": "9 vagas até R$ 2.600,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio",
-   "prazo_txt": "27/11/2026",
-   "prazo": "2026-11-27",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Recepcionista"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-areia-pb-abre-concurso-para-auxiliar-de-servicos-gerais-e-auxiliar-administrativo",
@@ -458,15 +435,38 @@
    "prazo_txt": "04 a 23/12/2026",
    "prazo": "2026-12-23",
    "st": "aberto",
+   "banca": null,
+   "prova": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "lida": true,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-goiana-pe-abre-selecao-com-454-vagas-e-salarios-de-ate-4750",
+   "titulo": "Secretaria Municipal de Saúde de Goiana - PE abre seleção com 454 vagas e salários de até R$ 4.750,00",
+   "orgao": "Secretaria Municipal de Saúde de Goiana",
+   "vagas": "209 vagas + 245 CR até R$ 4.750,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Médio / Técnico / Superior",
+   "prazo_txt": "23/12/2026",
+   "prazo": "2026-12-23",
+   "st": "aberto",
    "lida": true,
    "banca": null,
    "perfis": {
-    "geral_sup": "Cargos gerais do edital"
+    "fis": "Fisioterapeuta"
    },
    "prova": null,
    "local": true,
    "areas": [
-    "adm"
+    "fis"
    ],
    "novo": true
   },
@@ -515,6 +515,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
+   "titulo": "DPE - PB abre concurso público com salários de até R$ 5.197,50",
+   "orgao": "DPE - Defensoria Pública do Estado da Paraíba",
+   "vagas": "20 vagas até R$ 5.197,50",
+   "cargos": "Técnico da Defensoria, Analista da Defensoria",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "Reabertura de 02/12/2026 a 04/01/2027",
+   "prazo": "2027-01-04",
+   "st": "aberto",
+   "lida": true,
+   "banca": "FCC",
+   "perfis": {
+    "geral_sup": "Auditor"
+   },
+   "prova": "2027-02-28",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
