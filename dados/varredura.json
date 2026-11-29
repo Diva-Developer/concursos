@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T14:20",
+ "gerado_em": "2026-11-29T14:24",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -371,6 +371,29 @@
    "novo": false
   },
   {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+   "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
+   "orgao": "Secretaria Municipal de Saúde de Jataúba",
+   "vagas": "13 vagas até R$ 1.621,00",
+   "cargos": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
+   "nivel": "Ensino Médio",
+   "prazo_txt": "01 a 15/12/2026",
+   "prazo": "2026-12-15",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
    "titulo": "Prefeitura de Baía da Traição - PB abre concurso público com vagas em diversos cargos",
@@ -458,17 +481,17 @@
    "prazo_txt": "23/12/2026",
    "prazo": "2026-12-23",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "fis": "Fisioterapeuta"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "fis"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -527,17 +550,17 @@
    "prazo_txt": "Reabertura de 02/12/2026 a 04/01/2027",
    "prazo": "2027-01-04",
    "st": "aberto",
-   "lida": true,
    "banca": "FCC",
+   "prova": "2027-02-28",
    "perfis": {
     "geral_sup": "Auditor"
    },
-   "prova": "2027-02-28",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
