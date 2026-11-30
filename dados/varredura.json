@@ -1,83 +1,10 @@
 {
- "gerado_em": "2026-11-29T14:24",
+ "gerado_em": "2026-11-30T18:55",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-areia-pb-abre-concurso-para-auxiliar-de-servicos-gerais-e-auxiliar-administrativo",
-   "titulo": "Câmara de Areia - PB abre concurso para Auxiliar de Serviços Gerais e Auxiliar Administrativo",
-   "orgao": "Câmara de Areia",
-   "vagas": "4 vagas até R$ 1.621,00",
-   "cargos": "Auxiliar de Serviços Gerais, Auxiliar Administrativo",
-   "nivel": "Fundamental / Médio",
-   "prazo_txt": "29/11/2026",
-   "prazo": "2026-11-29",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-31",
-   "perfis": {
-    "adm_med": "Auxiliar Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/ifpb-abre-selecao-para-professor-substituto-de-informatica-no-campus-monteiro",
-   "titulo": "IFPB abre seleção para professor substituto de informática no campus Monteiro",
-   "orgao": "IFPB - Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",
-   "vagas": "1 vaga até R$ 4.326,60",
-   "cargos": "Professor substituto",
-   "nivel": "Superior",
-   "prazo_txt": "29/11/2026",
-   "prazo": "2026-11-29",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2026-12-18",
-   "perfis": {
-    "geral_sup": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos",
-   "titulo": "Prefeitura de Serra Grande - PB retifica concurso público com vagas para diversos cargos",
-   "orgao": "Prefeitura de Serra Grande",
-   "vagas": "41 vagas até R$ 3.651,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "prazo_txt": "29/11/2026",
-   "prazo": "2026-11-29",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-02-14",
-   "perfis": {
-    "ti_med": "Técnico de Informática",
-    "fis": "Fisioterapeuta",
-    "adm_med": "Agente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm",
-    "fis",
-    "ti"
-   ],
-   "novo": false
-  },
   {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/ifpb-pb-abre-selecao-para-professores-formadores-com-cadastro-reserva-em-sape",
@@ -323,6 +250,31 @@
    "novo": false
   },
   {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/aeda-pe-abre-processo-seletivo-com-51-vagas-e-salarios-de-ate-1907",
+   "titulo": "AEDA - PE abre processo seletivo com 51 vagas e salários de até R$ 1.907,40",
+   "orgao": "AEDA - Autarquia Educacional do Araripe",
+   "vagas": "51 vagas até R$ 1.907,40",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "11/12/2026",
+   "prazo": "2026-12-11",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Vigilante",
+    "adm_med": "Auxiliar Administrativo"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm",
+    "seg"
+   ],
+   "novo": true
+  },
+  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/corpo-de-bombeiros-militar-pb-concurso-abre-vagas-para-curso-de-formacao-de-oficiais",
    "titulo": "Corpo de Bombeiros Militar - PB: Concurso abre vagas para Curso de Formação de Oficiais",
@@ -381,17 +333,17 @@
    "prazo_txt": "01 a 15/12/2026",
    "prazo": "2026-12-15",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
