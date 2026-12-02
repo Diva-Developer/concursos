@@ -1,79 +1,10 @@
 {
- "gerado_em": "2026-11-30T18:55",
+ "gerado_em": "2026-12-02T03:29",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/ifpb-pb-abre-selecao-para-professores-formadores-com-cadastro-reserva-em-sape",
-   "titulo": "IFPB - PB abre seleção para professores formadores com cadastro reserva em Sapé",
-   "orgao": "IFPB - Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",
-   "vagas": "Cadastro reserva até R$ 50,00 por hora-aula",
-   "cargos": "Professor Formador",
-   "nivel": "Técnico / Superior",
-   "prazo_txt": "30/11/2026",
-   "prazo": "2026-11-30",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-lagoa-tapada-pb-abre-processo-seletivo-para-a-secretaria-de-educacao",
-   "titulo": "Prefeitura de São José da Lagoa Tapada - PB abre processo seletivo para a Secretaria de Educação",
-   "orgao": "Prefeitura de São José da Lagoa Tapada",
-   "vagas": "68 vagas até R$ 1.621,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Médio / Superior",
-   "prazo_txt": "30/11/2026",
-   "prazo": "2026-11-30",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2026-12-13",
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-olinda-pb-abre-processo-seletivo-para-professores-da-eja",
-   "titulo": "Prefeitura de Nova Olinda - PB abre processo seletivo para professores da EJA",
-   "orgao": "Prefeitura de Nova Olinda",
-   "vagas": "11 vagas até R$ 2.565,31",
-   "cargos": "Professor",
-   "nivel": "Superior",
-   "prazo_txt": "01/12/2026",
-   "prazo": "2026-12-01",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-17",
-   "perfis": {
-    "geral_sup": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-retifica-dois-concursos-publicos",
@@ -228,6 +159,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+   "titulo": "PMPE - PE abre concurso público com 1.320 vagas e salários de até R$ 12.937,33",
+   "orgao": "PMPE - Polícia Militar de Pernambuco",
+   "vagas": "1320 vagas até R$ 12.937,33",
+   "cargos": "Soldado, 2º Tenente",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "Reaberto até 10/12/2026",
+   "prazo": "2026-12-10",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Soldado"
+   },
+   "prova": "2027-02-21",
+   "local": true,
+   "areas": [
+    "seg"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242",
    "titulo": "Prefeitura de São Caetano - PE abre concurso público com salários de até R$ 3.242,00",
    "orgao": "Prefeitura de São Caetano",
@@ -260,19 +214,19 @@
    "prazo_txt": "11/12/2026",
    "prazo": "2026-12-11",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "seg_med": "Vigilante",
     "adm_med": "Auxiliar Administrativo"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "seg"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -330,7 +284,7 @@
    "vagas": "13 vagas até R$ 1.621,00",
    "cargos": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
    "nivel": "Ensino Médio",
-   "prazo_txt": "01 a 15/12/2026",
+   "prazo_txt": "15/12/2026",
    "prazo": "2026-12-15",
    "st": "aberto",
    "banca": null,
@@ -499,7 +453,7 @@
    "vagas": "20 vagas até R$ 5.197,50",
    "cargos": "Técnico da Defensoria, Analista da Defensoria",
    "nivel": "Médio / Superior",
-   "prazo_txt": "Reabertura de 02/12/2026 a 04/01/2027",
+   "prazo_txt": "Reaberto até 04/01/2027",
    "prazo": "2027-01-04",
    "st": "aberto",
    "banca": "FCC",
