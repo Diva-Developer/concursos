@@ -1,7 +1,7 @@
 {
- "geradoEm": "2026-12-02T03:29",
+ "geradoEm": "2026-12-03T07:56",
  "curadoria": "2026-10-22",
- "varredura": "2026-12-02T03:29",
+ "varredura": "2026-12-03T07:56",
  "inicioPlano": "2026-12-07",
  "grupos": [
   {
@@ -4752,7 +4752,7 @@
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "PMPE - PE abre concurso público com 1.320 vagas e salários de até R$ 12.937,33",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",

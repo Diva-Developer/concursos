@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T03:29",
+ "gerado_em": "2026-12-03T07:56",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -168,17 +168,17 @@
    "prazo_txt": "Reaberto até 10/12/2026",
    "prazo": "2026-12-10",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-21",
    "perfis": {
     "seg_med": "Soldado"
    },
-   "prova": "2027-02-21",
+   "lida": true,
    "local": true,
    "areas": [
     "seg"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
