@@ -1,40 +1,10 @@
 {
- "gerado_em": "2026-12-03T07:56",
+ "gerado_em": "2026-12-04T14:40",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-retifica-dois-concursos-publicos",
-   "titulo": "Prefeitura de Moreilândia - PE retifica dois concursos públicos",
-   "orgao": "Prefeitura de Moreilândia",
-   "vagas": "381 vagas até R$ 10.000,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Médio / Técnico / Superior",
-   "prazo_txt": "Reaberto até 03/12/2026",
-   "prazo": "2026-12-03",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-02-21",
-   "perfis": {
-    "seg_med": "Vigilante",
-    "ti_med": "Técnico em Informática",
-    "fis": "Fisioterapeuta",
-    "adm_med": "Agente Administrativo",
-    "geral_sup": "Advogado"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm",
-    "fis",
-    "seg",
-    "ti"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-toritama-pe-abre-selecao-com-vagas-para-diversos-cargos",
@@ -50,29 +20,6 @@
    "prova": null,
    "perfis": {
     "adm_med": "Agente Administrativo",
-    "geral_sup": "Procurador"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
-   "titulo": "Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42",
-   "orgao": "Câmara de Petrolina",
-   "vagas": "17 vagas até R$ 8.561,42",
-   "cargos": "Analista Legislativo, Procurador, Técnico Legislativo",
-   "nivel": "Médio / Superior",
-   "prazo_txt": "05/12/2026",
-   "prazo": "2026-12-05",
-   "st": "aberto",
-   "banca": "Idecan",
-   "prova": "2027-01-17",
-   "perfis": {
     "geral_sup": "Procurador"
    },
    "lida": true,
@@ -361,7 +308,7 @@
    "vagas": "30 vagas até R$ 8.745,75",
    "cargos": "Oficial do Quadro de Oficiais do Estado-Maior",
    "nivel": "Superior",
-   "prazo_txt": "04 a 23/12/2026",
+   "prazo_txt": "23/12/2026",
    "prazo": "2026-12-23",
    "st": "aberto",
    "banca": null,
@@ -517,6 +464,52 @@
     "ti"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis",
+   "titulo": "Prefeitura de Santa Luzia - PB abre concurso público com 168 vagas em diversos níveis",
+   "orgao": "Prefeitura de Santa Luzia",
+   "vagas": "168 vagas até R$ 5.000,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "prazo_txt": "08/12/2026 a 10/01/2027",
+   "prazo": "2027-01-10",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Agente Administrativo"
+   },
+   "prova": "2027-02-21",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-abre-concurso-publico-com-16-vagas-para-guarda-municipal",
+   "titulo": "Prefeitura de Glória do Goitá - PE abre concurso público com 16 vagas para Guarda Municipal",
+   "orgao": "Prefeitura de Glória do Goitá",
+   "vagas": "16 vagas até R$ 2.376,00",
+   "cargos": "Guarda Municipal",
+   "nivel": "Ensino Médio",
+   "prazo_txt": "15/02/2027",
+   "prazo": "2027-02-15",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Guarda Municipal"
+   },
+   "prova": "2027-03-14",
+   "local": true,
+   "areas": [
+    "seg"
+   ],
+   "novo": true
   }
  ]
 }
