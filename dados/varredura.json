@@ -1,34 +1,10 @@
 {
- "gerado_em": "2026-12-04T14:40",
+ "gerado_em": "2026-12-05T14:42",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-toritama-pe-abre-selecao-com-vagas-para-diversos-cargos",
-   "titulo": "Prefeitura de Toritama - PE abre seleção com vagas para diversos cargos",
-   "orgao": "Prefeitura de Toritama",
-   "vagas": "61 vagas até R$ 1.800,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "04/12/2026",
-   "prazo": "2026-12-04",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Agente Administrativo",
-    "geral_sup": "Procurador"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
@@ -476,17 +452,17 @@
    "prazo_txt": "08/12/2026 a 10/01/2027",
    "prazo": "2027-01-10",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-21",
    "perfis": {
     "adm_med": "Agente Administrativo"
    },
-   "prova": "2027-02-21",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -499,17 +475,17 @@
    "prazo_txt": "15/02/2027",
    "prazo": "2027-02-15",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-03-14",
    "perfis": {
     "seg_med": "Guarda Municipal"
    },
-   "prova": "2027-03-14",
+   "lida": true,
    "local": true,
    "areas": [
     "seg"
    ],
-   "novo": true
+   "novo": false
   }
  ]
 }
