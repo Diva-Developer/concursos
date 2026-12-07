@@ -1,37 +1,10 @@
 {
- "gerado_em": "2026-12-06T14:37",
+ "gerado_em": "2026-12-07T19:26",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
-   "titulo": "Prefeitura de Araripina - PE abre 1.099 vagas em processos seletivos",
-   "orgao": "Prefeitura de Araripina",
-   "vagas": "1099 vagas até R$ 16.100,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "prazo_txt": "06/12/2026",
-   "prazo": "2026-12-06",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "ti_med": "Técnico em Informática",
-    "fis": "Fisioterapeuta",
-    "adm_med": "Agente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm",
-    "fis",
-    "ti"
-   ],
-   "novo": false
-  },
   {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000",
@@ -278,6 +251,52 @@
   },
   {
    "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-ramos-pb-abre-processo-seletivo-para-agentes-de-saude-e-endemias",
+   "titulo": "Prefeitura de São José dos Ramos - PB abre processo seletivo para Agentes de Saúde e Endemias",
+   "orgao": "Prefeitura de São José dos Ramos",
+   "vagas": "3 vagas",
+   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+   "nivel": "Ensino Médio",
+   "prazo_txt": "18/12/2026",
+   "prazo": "2026-12-18",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": "2027-01-10",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-e-esportes-de-bonito-pe-abre-221-vagas-em-diversas-funcoes",
+   "titulo": "Secretaria de Educação e Esportes de Bonito - PE abre 221 vagas em diversas funções",
+   "orgao": "Secretaria de Educação e Esportes de Bonito",
+   "vagas": "221 vagas até R$ 5.130,63",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "22/12/2026",
+   "prazo": "2026-12-22",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Agente Administrativo"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/pmpb-pb-abre-concurso-publico-para-o-quadro-de-oficiais-com-30-vagas",
    "titulo": "PMPB - PB abre concurso público para o Quadro de Oficiais com 30 vagas",
    "orgao": "PMPB - Polícia Militar do Estado da Paraíba",
@@ -422,7 +441,7 @@
    "vagas": "42 vagas até R$ 14.000,00",
    "cargos": "Vários Cargos",
    "nivel": "Fundamental / Médio / Técnico / Superior",
-   "prazo_txt": "07/12/2026 a 07/01/2027",
+   "prazo_txt": "07/01/2027",
    "prazo": "2027-01-07",
    "st": "aberto",
    "banca": null,
@@ -440,6 +459,32 @@
     "ti"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos",
+   "titulo": "Prefeitura de Jurema - PE abre concurso público com 113 vagas em diversos cargos",
+   "orgao": "Prefeitura de Jurema",
+   "vagas": "113 vagas até R$ 8.000,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "prazo_txt": "08/01/2027",
+   "prazo": "2027-01-08",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "fis": "Fisioterapeuta",
+    "adm_med": "Agente Administrativo",
+    "geral_sup": "Advogado"
+   },
+   "prova": "2027-02-14",
+   "local": true,
+   "areas": [
+    "adm",
+    "fis"
+   ],
+   "novo": true
   },
   {
    "uf": "PB",
@@ -463,6 +508,32 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
+   "titulo": "CRC-PE abre concurso público com vagas para níveis médio e superior em Recife",
+   "orgao": "CRC - Conselho Regional de Contabilidade de Pernambuco",
+   "vagas": "4 vagas até R$ 4.908,39",
+   "cargos": "Vários Cargos",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "08/12/2026 a 19/01/2027",
+   "prazo": "2027-01-19",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "ti_sup": "Analista de Suporte",
+    "adm_med": "Assistente Administrativo",
+    "geral_sup": "Analista Administrativo"
+   },
+   "prova": "2027-04-04",
+   "local": true,
+   "areas": [
+    "adm",
+    "ti"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
