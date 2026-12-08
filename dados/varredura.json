@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T19:26",
+ "gerado_em": "2026-12-08T18:06",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -29,6 +29,29 @@
     "fis"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-pitimbu-pb-abre-selecao-com-146-vagas-e-salarios-de-ate-2500",
+   "titulo": "Secretaria Municipal de Educação de Pitimbu - PB abre seleção com 146 vagas e salários de até R$ 2.500,00",
+   "orgao": "Secretaria Municipal de Educação de Pitimbu",
+   "vagas": "146 vagas até R$ 2.500,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "09/12/2026",
+   "prazo": "2026-12-09",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -174,6 +197,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquaritinga-do-norte-pe-abre-selecao-com-217-vagas-e-formacao-de-cadastro-reserva",
+   "titulo": "Prefeitura de Taquaritinga do Norte - PE abre seleção com 217 vagas e formação de cadastro reserva",
+   "orgao": "SEDUCE - Secretaria Municipal de Educação, Cultura e Esportes de Taquaritinga do Norte",
+   "vagas": "217 vagas até R$ 1.987,97",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "14/12/2026",
+   "prazo": "2026-12-14",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Assistente Administrativo"
+   },
+   "prova": "2026-12-29",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
    "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
    "orgao": "Secretaria Municipal de Saúde de Jataúba",
@@ -260,17 +306,17 @@
    "prazo_txt": "18/12/2026",
    "prazo": "2026-12-18",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-01-10",
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": "2027-01-10",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -283,17 +329,17 @@
    "prazo_txt": "22/12/2026",
    "prazo": "2026-12-22",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Agente Administrativo"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -471,20 +517,20 @@
    "prazo_txt": "08/01/2027",
    "prazo": "2027-01-08",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-14",
    "perfis": {
     "fis": "Fisioterapeuta",
     "adm_med": "Agente Administrativo",
     "geral_sup": "Advogado"
    },
-   "prova": "2027-02-14",
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "fis"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -494,7 +540,7 @@
    "vagas": "168 vagas até R$ 5.000,00",
    "cargos": "Vários Cargos",
    "nivel": "Fundamental / Médio / Técnico / Superior",
-   "prazo_txt": "08/12/2026 a 10/01/2027",
+   "prazo_txt": "10/01/2027",
    "prazo": "2027-01-10",
    "st": "aberto",
    "banca": null,
@@ -517,23 +563,23 @@
    "vagas": "4 vagas até R$ 4.908,39",
    "cargos": "Vários Cargos",
    "nivel": "Médio / Superior",
-   "prazo_txt": "08/12/2026 a 19/01/2027",
+   "prazo_txt": "19/01/2027",
    "prazo": "2027-01-19",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-04-04",
    "perfis": {
     "ti_sup": "Analista de Suporte",
     "adm_med": "Assistente Administrativo",
     "geral_sup": "Analista Administrativo"
    },
-   "prova": "2027-04-04",
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "ti"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
