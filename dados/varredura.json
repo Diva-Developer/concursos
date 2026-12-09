@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T18:06",
+ "gerado_em": "2026-12-09T20:51",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -41,17 +41,17 @@
    "prazo_txt": "09/12/2026",
    "prazo": "2026-12-09",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -206,17 +206,17 @@
    "prazo_txt": "14/12/2026",
    "prazo": "2026-12-14",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2026-12-29",
    "perfis": {
     "adm_med": "Assistente Administrativo"
    },
-   "prova": "2026-12-29",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -434,6 +434,36 @@
    "novo": false
   },
   {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas",
+   "titulo": "Prefeitura de Moreilândia - PE abre concursos com vagas em diversas áreas",
+   "orgao": "Prefeitura de Moreilândia",
+   "vagas": "381 vagas até R$ 10.000,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Médio / Técnico / Superior",
+   "prazo_txt": "Reaberto até 28/12/2026",
+   "prazo": "2026-12-28",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Vigilante",
+    "ti_med": "Técnico em Informática",
+    "fis": "Fisioterapeuta",
+    "adm_med": "Agente Administrativo",
+    "geral_sup": "Advogado"
+   },
+   "prova": "2027-02-21",
+   "local": true,
+   "areas": [
+    "adm",
+    "fis",
+    "seg",
+    "ti"
+   ],
+   "novo": true
+  },
+  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
    "titulo": "DPE - PB abre concurso público com salários de até R$ 5.197,50",
@@ -554,6 +584,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561",
+   "titulo": "Câmara de Petrolina - PE abre concurso com 17 vagas e salários de até R$ 8.561,42",
+   "orgao": "Câmara de Petrolina",
+   "vagas": "17 vagas até R$ 8.561,42",
+   "cargos": "Analista Legislativo, Procurador, Técnico Legislativo",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "Reaberto até 11/01/2027",
+   "prazo": "2027-01-11",
+   "st": "aberto",
+   "lida": true,
+   "banca": "Idecan",
+   "perfis": {
+    "geral_sup": "Procurador"
+   },
+   "prova": "2027-02-28",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
