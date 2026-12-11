@@ -1,81 +1,10 @@
 {
- "gerado_em": "2026-12-09T20:51",
+ "gerado_em": "2026-12-10T23:17",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000",
-   "titulo": "Prefeitura de Parari - PB abre concurso público com salários de até R$ 10.000,00",
-   "orgao": "Prefeitura de Parari",
-   "vagas": "29 vagas até R$ 10.000,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "prazo_txt": "09/12/2026",
-   "prazo": "2026-12-09",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-31",
-   "perfis": {
-    "fis": "Fisioterapeuta",
-    "adm_med": "Agente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm",
-    "fis"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-pitimbu-pb-abre-selecao-com-146-vagas-e-salarios-de-ate-2500",
-   "titulo": "Secretaria Municipal de Educação de Pitimbu - PB abre seleção com 146 vagas e salários de até R$ 2.500,00",
-   "orgao": "Secretaria Municipal de Educação de Pitimbu",
-   "vagas": "146 vagas até R$ 2.500,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "09/12/2026",
-   "prazo": "2026-12-09",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-sao-caetano-pe-abre-204-vagas-para-professores",
-   "titulo": "Secretaria Municipal de Educação de São Caetano - PE abre 204 vagas para professores",
-   "orgao": "Secretaria Municipal de Educação de São Caetano",
-   "vagas": "204 vagas até R$ 2.871,96",
-   "cargos": "Professor",
-   "nivel": "Superior",
-   "prazo_txt": "09/12/2026",
-   "prazo": "2026-12-09",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2026-12-22",
-   "perfis": {
-    "geral_sup": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
@@ -196,52 +125,6 @@
    "novo": false
   },
   {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquaritinga-do-norte-pe-abre-selecao-com-217-vagas-e-formacao-de-cadastro-reserva",
-   "titulo": "Prefeitura de Taquaritinga do Norte - PE abre seleção com 217 vagas e formação de cadastro reserva",
-   "orgao": "SEDUCE - Secretaria Municipal de Educação, Cultura e Esportes de Taquaritinga do Norte",
-   "vagas": "217 vagas até R$ 1.987,97",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "14/12/2026",
-   "prazo": "2026-12-14",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2026-12-29",
-   "perfis": {
-    "adm_med": "Assistente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
-   "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
-   "orgao": "Secretaria Municipal de Saúde de Jataúba",
-   "vagas": "13 vagas até R$ 1.621,00",
-   "cargos": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
-   "nivel": "Ensino Médio",
-   "prazo_txt": "15/12/2026",
-   "prazo": "2026-12-15",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
    "titulo": "Prefeitura de Baía da Traição - PB abre concurso público com vagas em diversos cargos",
@@ -317,6 +200,52 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquaritinga-do-norte-pe-prorroga-inscricoes-de-selecao-com-218-vagas-e-cadastro-reserva",
+   "titulo": "Prefeitura de Taquaritinga do Norte - PE prorroga inscrições de seleção com 218 vagas e cadastro reserva",
+   "orgao": "SEDUCE - Taquaritinga do Norte",
+   "vagas": "218 vagas até R$ 1.987,97",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "Prorrogado até 18/12/2026",
+   "prazo": "2026-12-18",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Assistente Administrativo"
+   },
+   "prova": "2027-01-05",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
+   "titulo": "Prefeitura de Triunfo - PE abre seleção com 11 vagas de nível superior na saúde",
+   "orgao": "Prefeitura de Triunfo",
+   "vagas": "11 vagas até R$ 3.500,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "prazo_txt": "11 a 21/12/2026",
+   "prazo": "2026-12-21",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "fis": "Fisioterapia"
+   },
+   "prova": "2026-12-22",
+   "local": true,
+   "areas": [
+    "fis"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -444,8 +373,8 @@
    "prazo_txt": "Reaberto até 28/12/2026",
    "prazo": "2026-12-28",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-21",
    "perfis": {
     "seg_med": "Vigilante",
     "ti_med": "Técnico em Informática",
@@ -453,7 +382,7 @@
     "adm_med": "Agente Administrativo",
     "geral_sup": "Advogado"
    },
-   "prova": "2027-02-21",
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
@@ -461,7 +390,7 @@
     "seg",
     "ti"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -596,17 +525,17 @@
    "prazo_txt": "Reaberto até 11/01/2027",
    "prazo": "2027-01-11",
    "st": "aberto",
-   "lida": true,
    "banca": "Idecan",
+   "prova": "2027-02-28",
    "perfis": {
     "geral_sup": "Procurador"
    },
-   "prova": "2027-02-28",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
