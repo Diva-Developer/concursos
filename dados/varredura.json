@@ -1,34 +1,32 @@
 {
- "gerado_em": "2026-12-13T21:27",
+ "gerado_em": "2026-12-15T03:02",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
   {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-natuba-pb-abre-concurso-publico-para-diversos-cargos",
-   "titulo": "Prefeitura de Natuba - PB abre concurso público para diversos cargos",
-   "orgao": "Prefeitura de Natuba",
-   "vagas": "141 vagas até R$ 3.988,96",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "13/12/2026",
-   "prazo": "2026-12-13",
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-de-professores-para-o-programa-mulheres-mil",
+   "titulo": "IFPE - PE abre seleção de professores para o Programa Mulheres Mil",
+   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
+   "vagas": "2 vagas até R$ 50,00 por hora",
+   "cargos": "Professor",
+   "nivel": "Técnico / Superior",
+   "prazo_txt": "15/12/2026",
+   "prazo": "2026-12-15",
    "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-17",
-   "perfis": {
-    "fis": "Fisioterapeuta",
-    "adm_med": "Agente Administrativo"
-   },
    "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": null,
    "local": true,
    "areas": [
-    "adm",
-    "fis"
+    "adm"
    ],
-   "novo": false
+   "novo": true
   },
   {
    "uf": "BR",
@@ -152,6 +150,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-panelas-pe-abre-processo-seletivo-com-284-vagas-em-diversas-areas",
+   "titulo": "Prefeitura de Panelas - PE abre processo seletivo com 284 vagas em diversas áreas",
+   "orgao": "Prefeitura de Panelas",
+   "vagas": "284 vagas até R$ 3.847,97",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "20/12/2026",
+   "prazo": "2026-12-20",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Agente administrativo"
+   },
+   "prova": "2026-12-31",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
