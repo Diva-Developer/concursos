@@ -1,56 +1,10 @@
 {
- "gerado_em": "2026-12-15T03:02",
+ "gerado_em": "2026-12-16T01:03",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-de-professores-para-o-programa-mulheres-mil",
-   "titulo": "IFPE - PE abre seleção de professores para o Programa Mulheres Mil",
-   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
-   "vagas": "2 vagas até R$ 50,00 por hora",
-   "cargos": "Professor",
-   "nivel": "Técnico / Superior",
-   "prazo_txt": "15/12/2026",
-   "prazo": "2026-12-15",
-   "st": "aberto",
-   "lida": true,
-   "banca": null,
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "prova": null,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": true
-  },
-  {
-   "uf": "BR",
-   "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-com-10-vagas-e-reserva-para-tutores-da-uab",
-   "titulo": "IFPE - PE abre seleção com 10 vagas e reserva para tutores da UAB",
-   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
-   "vagas": "10 vagas até R$ 1.100,00",
-   "cargos": "Tutor",
-   "nivel": "Superior",
-   "prazo_txt": "15/12/2026",
-   "prazo": "2026-12-15",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "geral_sup": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
@@ -77,6 +31,31 @@
     "seg"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-piranhas-pb-abre-selecao-com-36-vagas-na-saude",
+   "titulo": "Prefeitura de São José de Piranhas - PB abre seleção com 36 vagas na saúde",
+   "orgao": "Prefeitura de São José de Piranhas",
+   "vagas": "36 vagas até R$ 2.200,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "prazo_txt": "16/12/2026",
+   "prazo": "2026-12-16",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "fis": "Fisioterapeuta",
+    "adm_med": "Recepcionista"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm",
+    "fis"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -162,17 +141,17 @@
    "prazo_txt": "20/12/2026",
    "prazo": "2026-12-20",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2026-12-31",
    "perfis": {
     "adm_med": "Agente administrativo"
    },
-   "prova": "2026-12-31",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -417,6 +396,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242",
+   "titulo": "Prefeitura de São Caetano - PE abre concurso público com salários de até R$ 3.242,00",
+   "orgao": "Prefeitura de São Caetano",
+   "vagas": "46 vagas até R$ 3.242,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "Prorrogado até 07/01/2027",
+   "prazo": "2027-01-07",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Procurador do Município"
+   },
+   "prova": "2027-01-31",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos",
    "titulo": "Prefeitura de Jurema - PE abre concurso público com 113 vagas em diversos cargos",
    "orgao": "Prefeitura de Jurema",
@@ -509,6 +511,54 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bonito-pe-abre-selecao-com-198-vagas-na-saude",
+   "titulo": "Prefeitura de Bonito - PE abre seleção com 198 vagas na saúde",
+   "orgao": "Secretaria Municipal de Saúde de Bonito",
+   "vagas": "198 vagas até R$ 1.621,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "prazo_txt": "14/01/2027",
+   "prazo": "2027-01-14",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "fis": "Fisioterapeuta",
+    "adm_med": "Digitador"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm",
+    "fis"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-infraestrutura-de-bonito-pe-abre-selecao-com-20-vagas",
+   "titulo": "Secretaria de Infraestrutura de Bonito - PE abre seleção com 20 vagas",
+   "orgao": "Secretaria de Infraestrutura de Bonito",
+   "vagas": "20 vagas até R$ 1.621,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio",
+   "prazo_txt": "14/01/2027",
+   "prazo": "2027-01-14",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Agente Administrativo"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
