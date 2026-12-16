@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T01:03",
+ "gerado_em": "2026-12-16T16:15",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -43,19 +43,19 @@
    "prazo_txt": "16/12/2026",
    "prazo": "2026-12-16",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "fis": "Fisioterapeuta",
     "adm_med": "Recepcionista"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "fis"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -405,17 +405,17 @@
    "prazo_txt": "Prorrogado até 07/01/2027",
    "prazo": "2027-01-07",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-01-31",
    "perfis": {
     "geral_sup": "Procurador do Município"
    },
-   "prova": "2027-01-31",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -523,19 +523,19 @@
    "prazo_txt": "14/01/2027",
    "prazo": "2027-01-14",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "fis": "Fisioterapeuta",
     "adm_med": "Digitador"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "fis"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -548,17 +548,17 @@
    "prazo_txt": "14/01/2027",
    "prazo": "2027-01-14",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Agente Administrativo"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
