@@ -1,83 +1,10 @@
 {
- "gerado_em": "2026-12-18T12:34",
+ "gerado_em": "2026-12-19T11:51",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-abre-concurso-publico-com-diversas-vagas",
-   "titulo": "Prefeitura de Custódia - PE abre concurso público com diversas vagas",
-   "orgao": "Prefeitura de Custódia",
-   "vagas": "384 vagas até R$ 8.000,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Técnico / Superior",
-   "prazo_txt": "18/12/2026",
-   "prazo": "2026-12-18",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-24",
-   "perfis": {
-    "seg_med": "Soldador",
-    "fis": "Fisioterapeuta",
-    "adm_med": "Agente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm",
-    "fis",
-    "seg"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-ramos-pb-abre-processo-seletivo-para-agentes-de-saude-e-endemias",
-   "titulo": "Prefeitura de São José dos Ramos - PB abre processo seletivo para Agentes de Saúde e Endemias",
-   "orgao": "Prefeitura de São José dos Ramos",
-   "vagas": "3 vagas",
-   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
-   "nivel": "Ensino Médio",
-   "prazo_txt": "18/12/2026",
-   "prazo": "2026-12-18",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-10",
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquaritinga-do-norte-pe-prorroga-inscricoes-de-selecao-com-218-vagas-e-cadastro-reserva",
-   "titulo": "Prefeitura de Taquaritinga do Norte - PE prorroga inscrições de seleção com 218 vagas e cadastro reserva",
-   "orgao": "SEDUCE - Taquaritinga do Norte",
-   "vagas": "218 vagas até R$ 1.987,97",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "Prorrogado até 18/12/2026",
-   "prazo": "2026-12-18",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-05",
-   "perfis": {
-    "adm_med": "Assistente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-panelas-pe-abre-processo-seletivo-com-284-vagas-em-diversas-areas",
@@ -204,17 +131,17 @@
    "prazo_txt": "26/12/2026",
    "prazo": "2026-12-26",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -303,17 +230,17 @@
    "prazo_txt": "04/01/2027",
    "prazo": "2027-01-04",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -445,17 +372,17 @@
    "prazo_txt": "28/12/2026 a 08/01/2027",
    "prazo": "2027-01-08",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Agente Administrativo"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -508,6 +435,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/univasf-pe-abre-processo-seletivo-com-18-vagas-para-professor-regente-em-diversas-areas",
+   "titulo": "Univasf - PE abre processo seletivo com 18 vagas para professor regente em diversas áreas",
+   "orgao": "Univasf - Universidade Federal do Vale do São Francisco",
+   "vagas": "18 vagas até R$ 1.850,00",
+   "cargos": "Professor regente",
+   "nivel": "Superior",
+   "prazo_txt": "21/12/2026 a 10/01/2027",
+   "prazo": "2027-01-10",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561",
    "titulo": "Câmara de Petrolina - PE abre concurso com 17 vagas e salários de até R$ 8.561,42",
    "orgao": "Câmara de Petrolina",
@@ -540,17 +490,17 @@
    "prazo_txt": "28/12/2026 a 11/01/2027",
    "prazo": "2027-01-11",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -634,17 +584,17 @@
    "prazo_txt": "21/12/2026 a 04/02/2027",
    "prazo": "2027-02-04",
    "st": "aberto",
-   "lida": true,
    "banca": "FGV",
+   "prova": "2027-03-21",
    "perfis": {
     "geral_sup": "Auditor"
    },
-   "prova": "2027-03-21",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -680,17 +630,17 @@
    "prazo_txt": "25/01 a 24/02/2027",
    "prazo": "2027-02-24",
    "st": "aberto",
-   "lida": true,
    "banca": "Marinha do Brasil",
+   "prova": "2027-04-25",
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": "2027-04-25",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -703,17 +653,17 @@
    "prazo_txt": "18 a 28/03/2027",
    "prazo": "2027-03-28",
    "st": "aberto",
-   "lida": true,
    "banca": "CPCon/UEPB",
+   "prova": "2027-04-01",
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": "2027-04-01",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   }
  ]
 }
