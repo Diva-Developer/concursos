@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T11:51",
+ "gerado_em": "2026-12-20T12:01",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -444,17 +444,17 @@
    "prazo_txt": "21/12/2026 a 10/01/2027",
    "prazo": "2027-01-10",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",

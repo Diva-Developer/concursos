@@ -1,7 +1,7 @@
 {
- "geradoEm": "2026-12-19T11:51",
+ "geradoEm": "2026-12-20T12:01",
  "curadoria": "2026-10-22",
- "varredura": "2026-12-19T11:51",
+ "varredura": "2026-12-20T12:01",
  "inicioPlano": "2026-12-21",
  "grupos": [
   {
@@ -5498,7 +5498,7 @@
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "Univasf - PE abre processo seletivo com 18 vagas para professor regente em diversas áreas",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
