@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-20T12:01",
+ "geradoEm": "2026-12-21T15:34",
  "curadoria": "2026-10-22",
- "varredura": "2026-12-20T12:01",
- "inicioPlano": "2026-12-21",
+ "varredura": "2026-12-21T15:34",
+ "inicioPlano": "2026-12-28",
  "grupos": [
   {
    "id": "agora",
@@ -92,13 +92,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 24.4,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -120,8 +120,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-15",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -142,8 +142,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-16",
-       "fim": "2027-01-29",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-05",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -159,8 +159,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-30",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -176,8 +176,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -199,8 +199,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -270,14 +270,14 @@
       "TAF"
      ],
      "totalHoras": 189,
-     "horasSemana": 24.1,
-     "referencia": "até a prova em 14/fev/2027, começando em 21/dez",
-     "alerta": null,
+     "horasSemana": 27.6,
+     "referencia": "até a prova em 14/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 27,6 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-01",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-06",
        "horas": 40,
        "tarefas": [
         "Interpretação de texto",
@@ -299,8 +299,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-02",
-       "fim": "2027-01-09",
+       "inicio": "2027-01-07",
+       "fim": "2027-01-14",
        "horas": 30,
        "tarefas": [
         "Porcentagem, regra de três, frações",
@@ -317,8 +317,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-10",
-       "fim": "2027-01-14",
+       "inicio": "2027-01-15",
+       "fim": "2027-01-18",
        "horas": 15,
        "tarefas": [
         "Windows, Office, internet e e-mail",
@@ -334,8 +334,8 @@
       },
       {
        "titulo": "Noções de Direito",
-       "inicio": "2027-01-15",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-26",
        "horas": 35,
        "tarefas": [
         "Art. 5º e art. 144 da Constituição",
@@ -357,8 +357,8 @@
       },
       {
        "titulo": "Legislação da corporação e do estado",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-30",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-01",
        "horas": 20,
        "tarefas": [
         "Estatuto e regulamento citados no edital",
@@ -374,8 +374,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-01-31",
-       "fim": "2027-02-03",
+       "inicio": "2027-02-02",
+       "fim": "2027-02-04",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 6 semanas",
@@ -385,7 +385,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-04",
+       "inicio": "2027-02-05",
        "fim": "2027-02-10",
        "horas": 23,
        "tarefas": [
@@ -477,14 +477,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 19.8,
-     "referencia": "até a prova em 28/fev/2027, começando em 21/dez",
+     "horasSemana": 22.0,
+     "referencia": "até a prova em 28/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-10",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -506,8 +506,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-21",
+       "inicio": "2027-01-11",
+       "fim": "2027-01-25",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -528,8 +528,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-22",
-       "fim": "2027-02-08",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-10",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -545,8 +545,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-02-09",
-       "fim": "2027-02-15",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-16",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -562,8 +562,8 @@
       },
       {
        "titulo": "Simulados no estilo FCC",
-       "inicio": "2027-02-16",
-       "fim": "2027-02-23",
+       "inicio": "2027-02-17",
+       "fim": "2027-02-24",
        "horas": 24,
        "tarefas": [
         "Fazer 2 provas anteriores da FCC para cargo parecido, cronometradas",
@@ -585,7 +585,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-24",
+       "inicio": "2027-02-25",
        "fim": "2027-02-27",
        "horas": 11,
        "tarefas": [
@@ -627,20 +627,20 @@
    "bancaProvas": null,
    "nivel": "Fundamental / Médio / Técnico / Superior",
    "vagas": "42 vagas",
-   "salario": "até R$ 14.000,00",
-   "salarioMax": 14000,
+   "salario": "até R$ 6.400,00",
+   "salarioMax": 6400,
    "inscricoes": "07/01/2027",
    "prazo": "2027-01-07",
    "prova": "2027-02-21",
    "previsao": null,
    "previsaoTxt": null,
    "estrutura": null,
-   "obs": "Prefeitura de Gurjão - PB abre concurso público com 40 vagas e salários de até R$ 14.000,00",
-   "novo": false,
+   "obs": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
+   "novo": true,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
-     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000"
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400"
     }
    ],
    "planos": [
@@ -660,14 +660,14 @@
       "TAF"
      ],
      "totalHoras": 189,
-     "horasSemana": 21.3,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 24.1,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-08",
        "horas": 40,
        "tarefas": [
         "Interpretação de texto",
@@ -689,8 +689,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-12",
+       "inicio": "2027-01-09",
+       "fim": "2027-01-16",
        "horas": 30,
        "tarefas": [
         "Porcentagem, regra de três, frações",
@@ -707,8 +707,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-13",
-       "fim": "2027-01-17",
+       "inicio": "2027-01-17",
+       "fim": "2027-01-21",
        "horas": 15,
        "tarefas": [
         "Windows, Office, internet e e-mail",
@@ -724,8 +724,8 @@
       },
       {
        "titulo": "Noções de Direito",
-       "inicio": "2027-01-18",
-       "fim": "2027-01-28",
+       "inicio": "2027-01-22",
+       "fim": "2027-01-31",
        "horas": 35,
        "tarefas": [
         "Art. 5º e art. 144 da Constituição",
@@ -747,8 +747,8 @@
       },
       {
        "titulo": "Legislação da corporação e do estado",
-       "inicio": "2027-01-29",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-06",
        "horas": 20,
        "tarefas": [
         "Estatuto e regulamento citados no edital",
@@ -764,8 +764,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-10",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 6 semanas",
@@ -775,8 +775,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 23,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -798,7 +798,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 11,
        "tarefas": [
@@ -827,14 +827,14 @@
       "IA e dados (editais recentes)"
      ],
      "totalHoras": 262,
-     "horasSemana": 29.6,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 29,6 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 33.3,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 33,3 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-01",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-06",
        "horas": 50,
        "tarefas": [
         "Interpretação e gramática em contexto",
@@ -856,8 +856,8 @@
       },
       {
        "titulo": "Engenharia de software e programação",
-       "inicio": "2027-01-02",
-       "fim": "2027-01-14",
+       "inicio": "2027-01-07",
+       "fim": "2027-01-18",
        "horas": 55,
        "tarefas": [
         "Scrum, Kanban, UML e testes",
@@ -879,8 +879,8 @@
       },
       {
        "titulo": "Banco de dados e SQL",
-       "inicio": "2027-01-15",
-       "fim": "2027-01-21",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-24",
        "horas": 30,
        "tarefas": [
         "Modelagem, normalização, transações",
@@ -901,8 +901,8 @@
       },
       {
        "titulo": "Redes, nuvem e DevOps",
-       "inicio": "2027-01-22",
-       "fim": "2027-01-28",
+       "inicio": "2027-01-25",
+       "fim": "2027-01-31",
        "horas": 30,
        "tarefas": [
         "TCP/IP, DNS, HTTP, VPN",
@@ -918,8 +918,8 @@
       },
       {
        "titulo": "Segurança da informação e LGPD",
-       "inicio": "2027-01-29",
-       "fim": "2027-02-05",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
        "horas": 35,
        "tarefas": [
         "ISO 27001/27002, criptografia, controle de acesso",
@@ -946,8 +946,8 @@
       },
       {
        "titulo": "Governança e legislação do órgão",
-       "inicio": "2027-02-06",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-10",
        "horas": 15,
        "tarefas": [
         "ITIL e COBIT no nível de conceito",
@@ -963,8 +963,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 32,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -986,7 +986,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 15,
        "tarefas": [
@@ -1013,14 +1013,14 @@
       "Conhecimentos gerais do município e do estado"
      ],
      "totalHoras": 153,
-     "horasSemana": 17.3,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 19.5,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-03",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -1041,8 +1041,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-04",
-       "fim": "2027-01-13",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -1058,8 +1058,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-14",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -1075,8 +1075,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-20",
-       "fim": "2027-01-27",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-30",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -1093,8 +1093,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-28",
-       "fim": "2027-02-05",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-06",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -1110,8 +1110,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-06",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-10",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -1121,8 +1121,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -1144,7 +1144,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 9,
        "tarefas": [
@@ -1214,14 +1214,14 @@
       "Conhecimentos gerais do município e do estado"
      ],
      "totalHoras": 153,
-     "horasSemana": 17.3,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 19.5,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-03",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -1242,8 +1242,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-04",
-       "fim": "2027-01-13",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -1259,8 +1259,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-14",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -1276,8 +1276,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-20",
-       "fim": "2027-01-27",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-30",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -1294,8 +1294,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-28",
-       "fim": "2027-02-05",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-06",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -1311,8 +1311,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-06",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-10",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -1322,8 +1322,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -1345,7 +1345,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 9,
        "tarefas": [
@@ -1415,13 +1415,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 24.4,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -1443,8 +1443,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-15",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -1465,8 +1465,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-16",
-       "fim": "2027-01-29",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-05",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -1482,8 +1482,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-30",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -1499,8 +1499,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -1522,8 +1522,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -1591,14 +1591,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 33.3,
-     "referencia": "até a prova em 31/jan/2027, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 33,3 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 40.1,
+     "referencia": "até a prova em 31/jan/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 40,1 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-29",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-04",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -1620,8 +1620,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2026-12-30",
-       "fim": "2027-01-08",
+       "inicio": "2027-01-05",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -1642,8 +1642,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-09",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-20",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -1659,8 +1659,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-19",
-       "fim": "2027-01-23",
+       "inicio": "2027-01-21",
+       "fim": "2027-01-24",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -1676,7 +1676,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-01-24",
+       "inicio": "2027-01-25",
        "fim": "2027-01-28",
        "horas": 24,
        "tarefas": [
@@ -1768,14 +1768,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 13.5,
-     "referencia": "até a prova em 01/abr/2027, começando em 21/dez",
+     "horasSemana": 14.5,
+     "referencia": "até a prova em 01/abr/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-12",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-18",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -1797,8 +1797,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-13",
-       "fim": "2027-02-05",
+       "inicio": "2027-01-19",
+       "fim": "2027-02-08",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -1819,8 +1819,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-02-06",
-       "fim": "2027-03-03",
+       "inicio": "2027-02-09",
+       "fim": "2027-03-04",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -1836,8 +1836,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-03-04",
-       "fim": "2027-03-13",
+       "inicio": "2027-03-05",
+       "fim": "2027-03-14",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -1853,8 +1853,8 @@
       },
       {
        "titulo": "Simulados no estilo CPCon/UEPB",
-       "inicio": "2027-03-14",
-       "fim": "2027-03-25",
+       "inicio": "2027-03-15",
+       "fim": "2027-03-26",
        "horas": 24,
        "tarefas": [
         "Fazer 2 provas anteriores da CPCon/UEPB para cargo parecido, cronometradas",
@@ -1876,210 +1876,9 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-03-26",
+       "inicio": "2027-03-27",
        "fim": "2027-03-31",
        "horas": 11,
-       "tarefas": [
-        "Revisar só caderno de erros e resumos",
-        "Nada de conteúdo novo na última semana",
-        "Conferir local de prova e documentos"
-       ],
-       "fontes": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cfe7fd1",
-   "nome": "Prefeitura de Panelas",
-   "uf": "PE",
-   "cidade": "Panelas",
-   "st": "aberto",
-   "status": "Inscrições abertas",
-   "grupo": "agora",
-   "mes": "2026-12",
-   "areas": [
-    "adm"
-   ],
-   "cargos": [
-    "Agente administrativo"
-   ],
-   "banca": "Banca a conferir",
-   "bancaFormato": "Banca ainda não identificada: confira no edital",
-   "bancaDicas": [
-    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
-    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
-   ],
-   "bancaProvas": null,
-   "nivel": "Fundamental / Médio / Superior",
-   "vagas": "284 vagas",
-   "salario": "até R$ 3.847,97",
-   "salarioMax": 3847,
-   "inscricoes": "20/12/2026",
-   "prazo": "2026-12-20",
-   "prova": "2026-12-31",
-   "previsao": null,
-   "previsaoTxt": null,
-   "estrutura": null,
-   "obs": "Prefeitura de Panelas - PE abre processo seletivo com 284 vagas em diversas áreas",
-   "novo": false,
-   "links": [
-    {
-     "nome": "Notícia e link do edital (PCI)",
-     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-panelas-pe-abre-processo-seletivo-com-284-vagas-em-diversas-areas"
-    }
-   ],
-   "planos": [
-    {
-     "perfil": "adm_med",
-     "cargo": "Agente administrativo",
-     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
-     "conteudo": [
-      "Língua Portuguesa",
-      "Matemática e raciocínio lógico",
-      "Informática (Office)",
-      "Noções de Administração e arquivologia",
-      "Redação oficial e atendimento",
-      "Noções de Direito Constitucional e Administrativo",
-      "Estatuto do servidor e lei orgânica",
-      "Conhecimentos gerais do município e do estado"
-     ],
-     "totalHoras": 153,
-     "horasSemana": 107.1,
-     "referencia": "até a prova em 31/dez/2026, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 107,1 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
-     "etapas": [
-      {
-       "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-22",
-       "horas": 35,
-       "tarefas": [
-        "Interpretação e gramática",
-        "120 questões da banca"
-       ],
-       "fontes": [
-        {
-         "nome": "QConcursos (filtro por banca e cargo)",
-         "url": "https://www.qconcursos.com/",
-         "gratis": false
-        },
-        {
-         "nome": "PCI Concursos: provas anteriores",
-         "url": "https://www.pciconcursos.com.br/provas/",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2026-12-23",
-       "fim": "2026-12-24",
-       "horas": 25,
-       "tarefas": [
-        "Porcentagem, regra de três, juros simples",
-        "Lógica e sequências"
-       ],
-       "fontes": [
-        {
-         "nome": "QConcursos (filtro por banca e cargo)",
-         "url": "https://www.qconcursos.com/",
-         "gratis": false
-        }
-       ]
-      },
-      {
-       "titulo": "Informática",
-       "inicio": "2026-12-25",
-       "fim": "2026-12-25",
-       "horas": 15,
-       "tarefas": [
-        "Word, Excel, internet e e-mail",
-        "Segurança básica"
-       ],
-       "fontes": [
-        {
-         "nome": "Cartilha de Segurança CERT.br",
-         "url": "https://cartilha.cert.br/",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2026-12-26",
-       "fim": "2026-12-26",
-       "horas": 20,
-       "tarefas": [
-        "Organização, atendimento ao público",
-        "Arquivologia e protocolo",
-        "Redação oficial"
-       ],
-       "fontes": [
-        {
-         "nome": "Manual de Redação da Presidência",
-         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Noções de Direito e legislação local",
-       "inicio": "2026-12-27",
-       "fim": "2026-12-28",
-       "horas": 20,
-       "tarefas": [
-        "Princípios da administração (art. 37)",
-        "Estatuto do servidor e lei orgânica"
-       ],
-       "fontes": [
-        {
-         "nome": "Constituição (Planalto)",
-         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Conhecimentos gerais",
-       "inicio": "2026-12-29",
-       "fim": "2026-12-28",
-       "horas": 10,
-       "tarefas": [
-        "História, geografia e economia do município e do estado",
-        "Atualidades dos últimos 6 meses"
-       ],
-       "fontes": []
-      },
-      {
-       "titulo": "Simulados no estilo da banca",
-       "inicio": "2026-12-29",
-       "fim": "2026-12-29",
-       "horas": 19,
-       "tarefas": [
-        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
-        "Simulado completo a cada 15 dias, no horário da prova",
-        "Refazer os erros e anotar no caderno de erros"
-       ],
-       "fontes": [
-        {
-         "nome": "PCI Concursos: provas anteriores",
-         "url": "https://www.pciconcursos.com.br/provas/",
-         "gratis": true
-        },
-        {
-         "nome": "QConcursos (filtro por banca e cargo)",
-         "url": "https://www.qconcursos.com/",
-         "gratis": false
-        }
-       ]
-      },
-      {
-       "titulo": "Reta final",
-       "inicio": "2026-12-30",
-       "fim": "2026-12-30",
-       "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
         "Nada de conteúdo novo na última semana",
@@ -2149,14 +1948,14 @@
       "Legislação do órgão (EBSERH, município)"
      ],
      "totalHoras": 226,
-     "horasSemana": 226.0,
-     "referencia": "até a prova em 22/dez/2026, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 226 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 28.2,
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 28,2 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-21",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-03",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -2177,8 +1976,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2026-12-22",
-       "fim": "2026-12-22",
+       "inicio": "2027-01-04",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -2205,8 +2004,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2026-12-23",
-       "fim": "2026-12-23",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-18",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -2222,8 +2021,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2026-12-24",
-       "fim": "2026-12-24",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -2240,8 +2039,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2026-12-25",
-       "fim": "2026-12-25",
+       "inicio": "2027-01-28",
+       "fim": "2027-02-06",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -2258,8 +2057,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2026-12-26",
-       "fim": "2026-12-26",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -2275,8 +2074,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2026-12-27",
-       "fim": "2026-12-27",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -2298,8 +2097,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2026-12-28",
-       "fim": "2026-12-27",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -2369,13 +2168,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -2396,8 +2195,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -2413,8 +2212,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -2430,8 +2229,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -2448,8 +2247,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-31",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -2465,8 +2264,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -2476,8 +2275,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -2499,8 +2298,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -2572,13 +2371,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 28.2,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": "Para cobrir tudo seriam 28,2 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-27",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-03",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -2599,8 +2398,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2026-12-28",
-       "fim": "2027-01-04",
+       "inicio": "2027-01-04",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -2627,8 +2426,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-18",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -2644,8 +2443,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-20",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -2662,8 +2461,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-01-21",
-       "fim": "2027-01-30",
+       "inicio": "2027-01-28",
+       "fim": "2027-02-06",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -2680,8 +2479,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-01-31",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -2697,8 +2496,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -2720,8 +2519,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -2791,13 +2590,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -2818,8 +2617,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -2835,8 +2634,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -2852,8 +2651,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -2870,8 +2669,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-31",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -2887,8 +2686,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -2898,8 +2697,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -2921,8 +2720,209 @@
       },
       {
        "titulo": "Reta final",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
+       "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c42aa30",
+   "nome": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
+   "uf": "PE",
+   "cidade": "Pernambuco (estado todo)",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm"
+   ],
+   "cargos": [
+    "Assistente Administrativo"
+   ],
+   "banca": "Banca a conferir",
+   "bancaFormato": "Banca ainda não identificada: confira no edital",
+   "bancaDicas": [
+    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
+    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
+   ],
+   "bancaProvas": null,
+   "nivel": "Técnico / Superior",
+   "vagas": "Cadastro de reserva, bolsa de R$ 50,00 por hora",
+   "salario": "Conferir no edital",
+   "salarioMax": 0,
+   "inscricoes": "27/12/2026",
+   "prazo": "2026-12-27",
+   "prova": null,
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "IFPE - PE abre processo seletivo para professores no Projeto Pronasci Juventude",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "adm_med",
+     "cargo": "Assistente Administrativo",
+     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática (Office)",
+      "Noções de Administração e arquivologia",
+      "Redação oficial e atendimento",
+      "Noções de Direito Constitucional e Administrativo",
+      "Estatuto do servidor e lei orgânica",
+      "Conhecimentos gerais do município e do estado"
+     ],
+     "totalHoras": 153,
+     "horasSemana": 19.1,
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 35,
+       "tarefas": [
+        "Interpretação e gramática",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
+       "horas": 25,
+       "tarefas": [
+        "Porcentagem, regra de três, juros simples",
+        "Lógica e sequências"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
+       "horas": 15,
+       "tarefas": [
+        "Word, Excel, internet e e-mail",
+        "Segurança básica"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Administração, arquivo e redação oficial",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
+       "horas": 20,
+       "tarefas": [
+        "Organização, atendimento ao público",
+        "Arquivologia e protocolo",
+        "Redação oficial"
+       ],
+       "fontes": [
+        {
+         "nome": "Manual de Redação da Presidência",
+         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito e legislação local",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
+       "horas": 20,
+       "tarefas": [
+        "Princípios da administração (art. 37)",
+        "Estatuto do servidor e lei orgânica"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Conhecimentos gerais",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
+       "horas": 10,
+       "tarefas": [
+        "História, geografia e economia do município e do estado",
+        "Atualidades dos últimos 6 meses"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
        "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "fim": "2027-02-18",
+       "horas": 19,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -2991,14 +2991,14 @@
       "Conhecimentos gerais do município e do estado"
      ],
      "totalHoras": 153,
-     "horasSemana": 31.5,
-     "referencia": "até a prova em 24/jan/2027, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 31,5 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 39.7,
+     "referencia": "até a prova em 24/jan/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 39,7 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-28",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-02",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -3019,8 +3019,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2026-12-29",
-       "fim": "2027-01-02",
+       "inicio": "2027-01-03",
+       "fim": "2027-01-07",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -3036,8 +3036,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-06",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-09",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -3053,8 +3053,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-07",
-       "fim": "2027-01-10",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-13",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -3071,8 +3071,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-11",
-       "fim": "2027-01-15",
+       "inicio": "2027-01-14",
+       "fim": "2027-01-16",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -3088,8 +3088,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-01-16",
-       "fim": "2027-01-17",
+       "inicio": "2027-01-17",
+       "fim": "2027-01-18",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -3099,7 +3099,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-01-18",
+       "inicio": "2027-01-19",
        "fim": "2027-01-21",
        "horas": 19,
        "tarefas": [
@@ -3200,14 +3200,14 @@
       "TAF"
      ],
      "totalHoras": 189,
-     "horasSemana": 21.3,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 24.1,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-08",
        "horas": 40,
        "tarefas": [
         "Interpretação de texto",
@@ -3229,8 +3229,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-12",
+       "inicio": "2027-01-09",
+       "fim": "2027-01-16",
        "horas": 30,
        "tarefas": [
         "Porcentagem, regra de três, frações",
@@ -3247,8 +3247,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-13",
-       "fim": "2027-01-17",
+       "inicio": "2027-01-17",
+       "fim": "2027-01-21",
        "horas": 15,
        "tarefas": [
         "Windows, Office, internet e e-mail",
@@ -3264,8 +3264,8 @@
       },
       {
        "titulo": "Noções de Direito",
-       "inicio": "2027-01-18",
-       "fim": "2027-01-28",
+       "inicio": "2027-01-22",
+       "fim": "2027-01-31",
        "horas": 35,
        "tarefas": [
         "Art. 5º e art. 144 da Constituição",
@@ -3287,8 +3287,8 @@
       },
       {
        "titulo": "Legislação da corporação e do estado",
-       "inicio": "2027-01-29",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-06",
        "horas": 20,
        "tarefas": [
         "Estatuto e regulamento citados no edital",
@@ -3304,8 +3304,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-10",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 6 semanas",
@@ -3315,8 +3315,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 23,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -3338,7 +3338,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 11,
        "tarefas": [
@@ -3365,14 +3365,14 @@
       "Noções de programação e banco de dados"
      ],
      "totalHoras": 159,
-     "horasSemana": 18.0,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 20.2,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e matemática",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-10",
        "horas": 40,
        "tarefas": [
         "Interpretação e gramática",
@@ -3394,8 +3394,8 @@
       },
       {
        "titulo": "Hardware, Windows e Linux",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-11",
+       "fim": "2027-01-20",
        "horas": 30,
        "tarefas": [
         "Componentes, montagem e manutenção",
@@ -3411,8 +3411,8 @@
       },
       {
        "titulo": "Redes e segurança",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-26",
+       "inicio": "2027-01-21",
+       "fim": "2027-01-29",
        "horas": 25,
        "tarefas": [
         "Modelo TCP/IP, cabeamento, Wi-Fi, IP",
@@ -3428,8 +3428,8 @@
       },
       {
        "titulo": "Office, suporte e noções de programação",
-       "inicio": "2027-01-27",
-       "fim": "2027-02-05",
+       "inicio": "2027-01-30",
+       "fim": "2027-02-07",
        "horas": 25,
        "tarefas": [
         "Planilhas e editores",
@@ -3446,8 +3446,8 @@
       },
       {
        "titulo": "Legislação local",
-       "inicio": "2027-02-06",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-10",
        "horas": 10,
        "tarefas": [
         "Estatuto do servidor e lei orgânica do município"
@@ -3456,8 +3456,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 20,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -3479,7 +3479,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 9,
        "tarefas": [
@@ -3508,14 +3508,14 @@
       "Legislação do órgão (EBSERH, município)"
      ],
      "totalHoras": 226,
-     "horasSemana": 25.5,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 25,5 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 28.8,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 28,8 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-28",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-03",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -3536,8 +3536,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2026-12-29",
-       "fim": "2027-01-05",
+       "inicio": "2027-01-04",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -3564,8 +3564,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-14",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-18",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -3581,8 +3581,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-01-15",
-       "fim": "2027-01-23",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-26",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -3599,8 +3599,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-01-24",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-05",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -3617,8 +3617,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-10",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -3634,8 +3634,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -3657,7 +3657,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 13,
        "tarefas": [
@@ -3684,14 +3684,14 @@
       "Conhecimentos gerais do município e do estado"
      ],
      "totalHoras": 153,
-     "horasSemana": 17.3,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 19.5,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-03",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -3712,8 +3712,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-04",
-       "fim": "2027-01-13",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -3729,8 +3729,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-14",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -3746,8 +3746,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-20",
-       "fim": "2027-01-27",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-30",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -3764,8 +3764,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-28",
-       "fim": "2027-02-05",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-06",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -3781,8 +3781,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-06",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-10",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -3792,8 +3792,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -3815,7 +3815,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-17",
+       "inicio": "2027-02-18",
        "fim": "2027-02-20",
        "horas": 9,
        "tarefas": [
@@ -3841,14 +3841,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 22.0,
-     "referencia": "até a prova em 21/fev/2027, começando em 21/dez",
+     "horasSemana": 24.8,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-03",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -3870,8 +3870,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-04",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-21",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -3892,8 +3892,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-22",
+       "fim": "2027-02-04",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -3909,8 +3909,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-09",
+       "inicio": "2027-02-05",
+       "fim": "2027-02-10",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -3926,7 +3926,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-10",
+       "inicio": "2027-02-11",
        "fim": "2027-02-17",
        "horas": 24,
        "tarefas": [
@@ -4019,13 +4019,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 24.4,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -4047,8 +4047,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-15",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -4069,8 +4069,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-16",
-       "fim": "2027-01-29",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-05",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -4086,8 +4086,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-30",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -4103,8 +4103,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -4126,8 +4126,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -4201,14 +4201,14 @@
       "TAF"
      ],
      "totalHoras": 311,
-     "horasSemana": 24.2,
-     "referencia": "até a prova em 21/mar/2027, começando em 21/dez",
-     "alerta": null,
+     "horasSemana": 26.2,
+     "referencia": "até a prova em 21/mar/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 26,2 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português e interpretação",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-08",
        "horas": 45,
        "tarefas": [
         "Interpretação e reescrita de frases",
@@ -4230,8 +4230,8 @@
       },
       {
        "titulo": "Informática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-12",
+       "inicio": "2027-01-09",
+       "fim": "2027-01-17",
        "horas": 35,
        "tarefas": [
         "Segurança, redes, nuvem e Office",
@@ -4253,8 +4253,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-13",
-       "fim": "2027-01-28",
+       "inicio": "2027-01-18",
+       "fim": "2027-02-01",
        "horas": 55,
        "tarefas": [
         "Art. 5º e art. 144 na lei seca",
@@ -4276,8 +4276,8 @@
       },
       {
        "titulo": "Penal e Processo Penal",
-       "inicio": "2027-01-29",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-02",
+       "fim": "2027-02-18",
        "horas": 65,
        "tarefas": [
         "Teoria do crime e crimes em espécie",
@@ -4304,8 +4304,8 @@
       },
       {
        "titulo": "Legislação especial, Direitos Humanos e lei do estado",
-       "inicio": "2027-02-17",
-       "fim": "2027-02-27",
+       "inicio": "2027-02-19",
+       "fim": "2027-03-01",
        "horas": 40,
        "tarefas": [
         "Drogas, desarmamento, abuso de autoridade, Maria da Penha",
@@ -4322,8 +4322,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-02-28",
-       "fim": "2027-03-04",
+       "inicio": "2027-03-02",
+       "fim": "2027-03-05",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 8 semanas",
@@ -4333,7 +4333,7 @@
       },
       {
        "titulo": "Simulados no estilo Cebraspe",
-       "inicio": "2027-03-05",
+       "inicio": "2027-03-06",
        "fim": "2027-03-15",
        "horas": 38,
        "tarefas": [
@@ -4425,14 +4425,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 33.3,
-     "referencia": "até a prova em 31/jan/2027, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 33,3 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 40.1,
+     "referencia": "até a prova em 31/jan/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 40,1 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-29",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-04",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -4454,8 +4454,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2026-12-30",
-       "fim": "2027-01-08",
+       "inicio": "2027-01-05",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -4476,8 +4476,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-09",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-20",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -4493,8 +4493,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-19",
-       "fim": "2027-01-23",
+       "inicio": "2027-01-21",
+       "fim": "2027-01-24",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -4510,7 +4510,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-01-24",
+       "inicio": "2027-01-25",
        "fim": "2027-01-28",
        "horas": 24,
        "tarefas": [
@@ -4604,12 +4604,561 @@
      ],
      "totalHoras": 153,
      "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 35,
+       "tarefas": [
+        "Interpretação e gramática",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
+       "horas": 25,
+       "tarefas": [
+        "Porcentagem, regra de três, juros simples",
+        "Lógica e sequências"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
+       "horas": 15,
+       "tarefas": [
+        "Word, Excel, internet e e-mail",
+        "Segurança básica"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Administração, arquivo e redação oficial",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
+       "horas": 20,
+       "tarefas": [
+        "Organização, atendimento ao público",
+        "Arquivologia e protocolo",
+        "Redação oficial"
+       ],
+       "fontes": [
+        {
+         "nome": "Manual de Redação da Presidência",
+         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito e legislação local",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
+       "horas": 20,
+       "tarefas": [
+        "Princípios da administração (art. 37)",
+        "Estatuto do servidor e lei orgânica"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Conhecimentos gerais",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
+       "horas": 10,
+       "tarefas": [
+        "História, geografia e economia do município e do estado",
+        "Atualidades dos últimos 6 meses"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
+       "horas": 19,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
+       "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c48c421",
+   "nome": "Prefeitura de Custódia",
+   "uf": "PE",
+   "cidade": "Custódia",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm",
+    "fis",
+    "seg"
+   ],
+   "cargos": [
+    "Soldador",
+    "Fisioterapeuta",
+    "Agente Administrativo"
+   ],
+   "banca": "Banca a conferir",
+   "bancaFormato": "Banca ainda não identificada: confira no edital",
+   "bancaDicas": [
+    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
+    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
+   ],
+   "bancaProvas": null,
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "vagas": "384 vagas",
+   "salario": "até R$ 8.000,00",
+   "salarioMax": 8000,
+   "inscricoes": "Prorrogado até 08/01/2027",
+   "prazo": "2027-01-08",
+   "prova": "2027-01-24",
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "Prefeitura de Custódia - PE prorroga inscrições de concurso público",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-prorroga-inscricoes-de-concurso-publico"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "seg_med",
+     "cargo": "Soldador",
+     "nome": "Segurança de nível médio (Soldado, Guarda, Agente de Trânsito)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática",
+      "Noções de Direito Constitucional (art. 5º e 144)",
+      "Noções de Direito Penal e Direitos Humanos",
+      "Estatuto da corporação ou do município",
+      "História e geografia do estado",
+      "Redação (PM)",
+      "TAF"
+     ],
+     "totalHoras": 189,
+     "horasSemana": 49.0,
+     "referencia": "até a prova em 24/jan/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 49 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-02",
+       "horas": 40,
+       "tarefas": [
+        "Interpretação de texto",
+        "Gramática: concordância, crase, pontuação",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-03",
+       "fim": "2027-01-06",
+       "horas": 30,
+       "tarefas": [
+        "Porcentagem, regra de três, frações",
+        "Lógica básica e sequências",
+        "100 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-07",
+       "fim": "2027-01-08",
+       "horas": 15,
+       "tarefas": [
+        "Windows, Office, internet e e-mail",
+        "Segurança básica: vírus, backup, senhas"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito",
+       "inicio": "2027-01-09",
+       "fim": "2027-01-13",
+       "horas": 35,
+       "tarefas": [
+        "Art. 5º e art. 144 da Constituição",
+        "Crimes contra a pessoa e o patrimônio (noções)",
+        "Direitos Humanos e uso da força"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Código Penal",
+         "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Legislação da corporação e do estado",
+       "inicio": "2027-01-14",
+       "fim": "2027-01-16",
+       "horas": 20,
+       "tarefas": [
+        "Estatuto e regulamento citados no edital",
+        "História e geografia do estado"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Redação e TAF",
+       "inicio": "2027-01-17",
+       "fim": "2027-01-18",
+       "horas": 15,
+       "tarefas": [
+        "1 redação por semana nas últimas 6 semanas",
+        "Treino físico 3x por semana desde o início"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-21",
+       "horas": 23,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-01-22",
+       "fim": "2027-01-23",
+       "horas": 11,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    },
+    {
+     "perfil": "fis",
+     "cargo": "Fisioterapeuta",
+     "nome": "Fisioterapeuta",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Legislação do SUS (Lei 8.080, 8.142, Decreto 7.508)",
+      "Ética profissional (COFFITO)",
+      "Anatomia, fisiologia e cinesiologia",
+      "Fisioterapia cardiorrespiratória e UTI",
+      "Neurofuncional",
+      "Traumato-ortopédica",
+      "Saúde da mulher, pediatria e geriatria",
+      "Saúde coletiva",
+      "Legislação do órgão (EBSERH, município)"
+     ],
+     "totalHoras": 226,
+     "horasSemana": 58.6,
+     "referencia": "até a prova em 24/jan/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 58,6 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2026-12-31",
+       "horas": 30,
+       "tarefas": [
+        "Interpretação e gramática",
+        "100 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "SUS e saúde coletiva",
+       "inicio": "2027-01-01",
+       "fim": "2027-01-03",
+       "horas": 30,
+       "tarefas": [
+        "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
+        "Princípios e diretrizes, atenção básica",
+        "100 questões de SUS"
+       ],
+       "fontes": [
+        {
+         "nome": "Lei 8.080/1990 (SUS)",
+         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Lei 8.142/1990",
+         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Decreto 7.508/2011",
+         "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
+       "inicio": "2027-01-04",
+       "fim": "2027-01-07",
+       "horas": 30,
+       "tarefas": [
+        "Código de Ética do COFFITO",
+        "Avaliação, cinesiologia e recursos terapêuticos"
+       ],
+       "fontes": [
+        {
+         "nome": "Código de Ética (COFFITO 424/2013)",
+         "url": "https://www.coffito.gov.br/nsite/?p=3187",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Cardiorrespiratória e UTI",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-11",
+       "horas": 35,
+       "tarefas": [
+        "Ventilação mecânica e desmame",
+        "Gasometria e oxigenoterapia",
+        "80 questões"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Neuro e traumato-ortopédica",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-16",
+       "horas": 40,
+       "tarefas": [
+        "AVC, lesão medular, Parkinson",
+        "Fraturas, lesões esportivas, pós-operatório",
+        "80 questões"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Mulher, pediatria, geriatria e órgão",
+       "inicio": "2027-01-17",
+       "fim": "2027-01-18",
+       "horas": 20,
+       "tarefas": [
+        "Gestação, neonatal, idoso",
+        "Legislação do órgão citada no edital"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-21",
+       "horas": 28,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-01-22",
+       "fim": "2027-01-23",
+       "horas": 13,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    },
+    {
+     "perfil": "adm_med",
+     "cargo": "Agente Administrativo",
+     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática (Office)",
+      "Noções de Administração e arquivologia",
+      "Redação oficial e atendimento",
+      "Noções de Direito Constitucional e Administrativo",
+      "Estatuto do servidor e lei orgânica",
+      "Conhecimentos gerais do município e do estado"
+     ],
+     "totalHoras": 153,
+     "horasSemana": 39.7,
+     "referencia": "até a prova em 24/jan/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 39,7 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
        "fim": "2027-01-02",
        "horas": 35,
        "tarefas": [
@@ -4632,7 +5181,7 @@
       {
        "titulo": "Matemática e raciocínio lógico",
        "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "fim": "2027-01-07",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -4648,8 +5197,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-09",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -4665,8 +5214,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-13",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -4683,8 +5232,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-31",
+       "inicio": "2027-01-14",
+       "fim": "2027-01-16",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -4700,8 +5249,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-04",
+       "inicio": "2027-01-17",
+       "fim": "2027-01-18",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -4711,8 +5260,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-21",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -4734,8 +5283,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-01-22",
+       "fim": "2027-01-23",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -4805,13 +5354,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -4832,8 +5381,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -4849,8 +5398,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -4866,8 +5415,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -4884,8 +5433,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-31",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -4901,8 +5450,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -4912,8 +5461,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -4935,8 +5484,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -5010,14 +5559,14 @@
       "Legislação do órgão (EBSERH, município)"
      ],
      "totalHoras": 226,
-     "horasSemana": 28.8,
-     "referencia": "até a prova em 14/fev/2027, começando em 21/dez",
-     "alerta": "Para cobrir tudo seriam 28,8 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "horasSemana": 33.0,
+     "referencia": "até a prova em 14/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 33 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-27",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-02",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -5038,8 +5587,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2026-12-28",
-       "fim": "2027-01-04",
+       "inicio": "2027-01-03",
+       "fim": "2027-01-09",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -5066,8 +5615,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-15",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -5083,8 +5632,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-16",
+       "fim": "2027-01-23",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -5101,8 +5650,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-01-20",
-       "fim": "2027-01-29",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -5119,8 +5668,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-01-30",
-       "fim": "2027-02-03",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-04",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -5136,7 +5685,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-04",
+       "inicio": "2027-02-05",
        "fim": "2027-02-10",
        "horas": 28,
        "tarefas": [
@@ -5186,14 +5735,14 @@
       "Conhecimentos gerais do município e do estado"
      ],
      "totalHoras": 153,
-     "horasSemana": 19.5,
-     "referencia": "até a prova em 14/fev/2027, começando em 21/dez",
+     "horasSemana": 22.3,
+     "referencia": "até a prova em 14/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-07",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -5214,8 +5763,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-15",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -5231,8 +5780,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-16",
+       "fim": "2027-01-20",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -5248,8 +5797,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-23",
+       "inicio": "2027-01-21",
+       "fim": "2027-01-26",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -5266,8 +5815,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-24",
-       "fim": "2027-01-30",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-01",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -5283,8 +5832,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-01-31",
-       "fim": "2027-02-03",
+       "inicio": "2027-02-02",
+       "fim": "2027-02-04",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -5294,7 +5843,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-04",
+       "inicio": "2027-02-05",
        "fim": "2027-02-10",
        "horas": 19,
        "tarefas": [
@@ -5343,14 +5892,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 24.8,
-     "referencia": "até a prova em 14/fev/2027, começando em 21/dez",
-     "alerta": null,
+     "horasSemana": 28.4,
+     "referencia": "até a prova em 14/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 28,4 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-07",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -5372,8 +5921,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-14",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-18",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -5394,8 +5943,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-15",
-       "fim": "2027-01-28",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-30",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -5411,8 +5960,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-29",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-04",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -5428,7 +5977,7 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-04",
+       "inicio": "2027-02-05",
        "fim": "2027-02-10",
        "horas": 24,
        "tarefas": [
@@ -5491,7 +6040,7 @@
    "vagas": "18 vagas",
    "salario": "até R$ 1.850,00",
    "salarioMax": 1850,
-   "inscricoes": "21/12/2026 a 10/01/2027",
+   "inscricoes": "10/01/2027",
    "prazo": "2027-01-10",
    "prova": null,
    "previsao": null,
@@ -5521,13 +6070,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 24.4,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -5549,8 +6098,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-15",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -5571,8 +6120,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-16",
-       "fim": "2027-01-29",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-05",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -5588,8 +6137,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-01-30",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -5605,8 +6154,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -5628,8 +6177,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -5697,14 +6246,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 19.8,
-     "referencia": "até a prova em 28/fev/2027, começando em 21/dez",
+     "horasSemana": 22.0,
+     "referencia": "até a prova em 28/fev/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-10",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -5726,8 +6275,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-21",
+       "inicio": "2027-01-11",
+       "fim": "2027-01-25",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -5748,8 +6297,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-01-22",
-       "fim": "2027-02-08",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-10",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -5765,8 +6314,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-02-09",
-       "fim": "2027-02-15",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-16",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -5782,8 +6331,8 @@
       },
       {
        "titulo": "Simulados no estilo Idecan",
-       "inicio": "2027-02-16",
-       "fim": "2027-02-23",
+       "inicio": "2027-02-17",
+       "fim": "2027-02-24",
        "horas": 24,
        "tarefas": [
         "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
@@ -5805,7 +6354,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-24",
+       "inicio": "2027-02-25",
        "fim": "2027-02-27",
        "horas": 11,
        "tarefas": [
@@ -5880,13 +6429,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 28.2,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": "Para cobrir tudo seriam 28,2 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2026-12-27",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-03",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -5907,8 +6456,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2026-12-28",
-       "fim": "2027-01-04",
+       "inicio": "2027-01-04",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -5935,8 +6484,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-18",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -5952,8 +6501,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-20",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -5970,8 +6519,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-01-21",
-       "fim": "2027-01-30",
+       "inicio": "2027-01-28",
+       "fim": "2027-02-06",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -5988,8 +6537,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-01-31",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-11",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -6005,8 +6554,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -6028,8 +6577,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -6056,13 +6605,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -6083,8 +6632,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -6100,8 +6649,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -6117,8 +6666,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -6135,8 +6684,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-31",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -6152,8 +6701,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -6163,8 +6712,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -6186,8 +6735,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -6257,13 +6806,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-02",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -6284,8 +6833,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-03",
-       "fim": "2027-01-11",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -6301,8 +6850,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-12",
-       "fim": "2027-01-16",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -6318,8 +6867,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-17",
-       "fim": "2027-01-24",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -6336,8 +6885,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-01-25",
-       "fim": "2027-01-31",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -6353,8 +6902,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-04",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -6364,8 +6913,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-05",
-       "fim": "2027-02-11",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -6387,8 +6936,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-14",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -6428,7 +6977,7 @@
    "vagas": "146 vagas",
    "salario": "até R$ 22.921,71",
    "salarioMax": 22921,
-   "inscricoes": "21/12/2026 a 04/02/2027",
+   "inscricoes": "04/02/2027",
    "prazo": "2027-02-04",
    "prova": "2027-03-21",
    "previsao": null,
@@ -6457,14 +7006,14 @@
       "Conhecimentos específicos do cargo (edital)"
      ],
      "totalHoras": 195,
-     "horasSemana": 15.2,
-     "referencia": "até a prova em 21/mar/2027, começando em 21/dez",
+     "horasSemana": 16.4,
+     "referencia": "até a prova em 21/mar/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-10",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-15",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -6486,8 +7035,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-11",
-       "fim": "2027-01-31",
+       "inicio": "2027-01-16",
+       "fim": "2027-02-03",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -6508,8 +7057,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-23",
+       "inicio": "2027-02-04",
+       "fim": "2027-02-25",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -6525,8 +7074,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-02-24",
-       "fim": "2027-03-04",
+       "inicio": "2027-02-26",
+       "fim": "2027-03-05",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -6542,7 +7091,7 @@
       },
       {
        "titulo": "Simulados no estilo FGV",
-       "inicio": "2027-03-05",
+       "inicio": "2027-03-06",
        "fim": "2027-03-15",
        "horas": 24,
        "tarefas": [
@@ -6636,14 +7185,14 @@
       "TAF"
      ],
      "totalHoras": 189,
-     "horasSemana": 15.9,
-     "referencia": "até a prova em 14/mar/2027, começando em 21/dez",
+     "horasSemana": 17.4,
+     "referencia": "até a prova em 14/mar/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-07",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-12",
        "horas": 40,
        "tarefas": [
         "Interpretação de texto",
@@ -6665,8 +7214,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-08",
-       "fim": "2027-01-20",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-24",
        "horas": 30,
        "tarefas": [
         "Porcentagem, regra de três, frações",
@@ -6683,8 +7232,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-21",
-       "fim": "2027-01-26",
+       "inicio": "2027-01-25",
+       "fim": "2027-01-30",
        "horas": 15,
        "tarefas": [
         "Windows, Office, internet e e-mail",
@@ -6700,8 +7249,8 @@
       },
       {
        "titulo": "Noções de Direito",
-       "inicio": "2027-01-27",
-       "fim": "2027-02-11",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-13",
        "horas": 35,
        "tarefas": [
         "Art. 5º e art. 144 da Constituição",
@@ -6723,8 +7272,8 @@
       },
       {
        "titulo": "Legislação da corporação e do estado",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-19",
+       "inicio": "2027-02-14",
+       "fim": "2027-02-21",
        "horas": 20,
        "tarefas": [
         "Estatuto e regulamento citados no edital",
@@ -6740,8 +7289,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-02-20",
-       "fim": "2027-02-26",
+       "inicio": "2027-02-22",
+       "fim": "2027-02-27",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 6 semanas",
@@ -6751,8 +7300,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-27",
-       "fim": "2027-03-08",
+       "inicio": "2027-02-28",
+       "fim": "2027-03-09",
        "horas": 23,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -6774,7 +7323,7 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-03-09",
+       "inicio": "2027-03-10",
        "fim": "2027-03-13",
        "horas": 11,
        "tarefas": [
@@ -6844,14 +7393,14 @@
       "Conhecimentos gerais do município e do estado"
      ],
      "totalHoras": 153,
-     "horasSemana": 8.6,
-     "referencia": "até a prova em 25/abr/2027, começando em 21/dez",
+     "horasSemana": 9.1,
+     "referencia": "até a prova em 25/abr/2027, começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-18",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-23",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -6872,8 +7421,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-24",
+       "fim": "2027-02-11",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -6889,8 +7438,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-02-08",
-       "fim": "2027-02-19",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-23",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -6906,8 +7455,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-02-20",
-       "fim": "2027-03-08",
+       "inicio": "2027-02-24",
+       "fim": "2027-03-10",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -6924,8 +7473,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-03-09",
-       "fim": "2027-03-24",
+       "inicio": "2027-03-11",
+       "fim": "2027-03-26",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -6941,8 +7490,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-03-25",
-       "fim": "2027-04-01",
+       "inicio": "2027-03-27",
+       "fim": "2027-04-02",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -6952,7 +7501,7 @@
       },
       {
        "titulo": "Simulados no estilo Marinha do Brasil",
-       "inicio": "2027-04-02",
+       "inicio": "2027-04-03",
        "fim": "2027-04-17",
        "horas": 19,
        "tarefas": [
@@ -7050,13 +7599,13 @@
      ],
      "totalHoras": 311,
      "horasSemana": 19.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e interpretação",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Interpretação e reescrita de frases",
@@ -7078,8 +7627,8 @@
       },
       {
        "titulo": "Informática e raciocínio lógico",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-25",
        "horas": 35,
        "tarefas": [
         "Segurança, redes, nuvem e Office",
@@ -7101,8 +7650,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-14",
        "horas": 55,
        "tarefas": [
         "Art. 5º e art. 144 na lei seca",
@@ -7124,8 +7673,8 @@
       },
       {
        "titulo": "Penal e Processo Penal",
-       "inicio": "2027-02-08",
-       "fim": "2027-03-02",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-09",
        "horas": 65,
        "tarefas": [
         "Teoria do crime e crimes em espécie",
@@ -7152,8 +7701,8 @@
       },
       {
        "titulo": "Legislação especial, Direitos Humanos e lei do estado",
-       "inicio": "2027-03-03",
-       "fim": "2027-03-16",
+       "inicio": "2027-03-10",
+       "fim": "2027-03-23",
        "horas": 40,
        "tarefas": [
         "Drogas, desarmamento, abuso de autoridade, Maria da Penha",
@@ -7170,8 +7719,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-17",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-24",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 8 semanas",
@@ -7181,8 +7730,8 @@
       },
       {
        "titulo": "Simulados no estilo Idecan",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 38,
        "tarefas": [
         "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
@@ -7204,8 +7753,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 18,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -7280,13 +7829,13 @@
      ],
      "totalHoras": 311,
      "horasSemana": 19.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e interpretação",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Interpretação e reescrita de frases",
@@ -7308,8 +7857,8 @@
       },
       {
        "titulo": "Informática e raciocínio lógico",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-25",
        "horas": 35,
        "tarefas": [
         "Segurança, redes, nuvem e Office",
@@ -7331,8 +7880,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-14",
        "horas": 55,
        "tarefas": [
         "Art. 5º e art. 144 na lei seca",
@@ -7354,8 +7903,8 @@
       },
       {
        "titulo": "Penal e Processo Penal",
-       "inicio": "2027-02-08",
-       "fim": "2027-03-02",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-09",
        "horas": 65,
        "tarefas": [
         "Teoria do crime e crimes em espécie",
@@ -7382,8 +7931,8 @@
       },
       {
        "titulo": "Legislação especial, Direitos Humanos e lei do estado",
-       "inicio": "2027-03-03",
-       "fim": "2027-03-16",
+       "inicio": "2027-03-10",
+       "fim": "2027-03-23",
        "horas": 40,
        "tarefas": [
         "Drogas, desarmamento, abuso de autoridade, Maria da Penha",
@@ -7400,8 +7949,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-17",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-24",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 8 semanas",
@@ -7411,8 +7960,8 @@
       },
       {
        "titulo": "Simulados no estilo Cebraspe",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 38,
        "tarefas": [
         "Montar o simulado no formato do edital: Previsão: 60 questões (20 gerais e 40 específicas).",
@@ -7435,8 +7984,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 18,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -7507,13 +8056,13 @@
      ],
      "totalHoras": 189,
      "horasSemana": 11.8,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-13",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-20",
        "horas": 40,
        "tarefas": [
         "Interpretação de texto",
@@ -7535,8 +8084,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-14",
-       "fim": "2027-01-30",
+       "inicio": "2027-01-21",
+       "fim": "2027-02-06",
        "horas": 30,
        "tarefas": [
         "Porcentagem, regra de três, frações",
@@ -7553,8 +8102,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-31",
-       "fim": "2027-02-08",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-15",
        "horas": 15,
        "tarefas": [
         "Windows, Office, internet e e-mail",
@@ -7570,8 +8119,8 @@
       },
       {
        "titulo": "Noções de Direito",
-       "inicio": "2027-02-09",
-       "fim": "2027-03-01",
+       "inicio": "2027-02-16",
+       "fim": "2027-03-08",
        "horas": 35,
        "tarefas": [
         "Art. 5º e art. 144 da Constituição",
@@ -7593,8 +8142,8 @@
       },
       {
        "titulo": "Legislação da corporação e do estado",
-       "inicio": "2027-03-02",
-       "fim": "2027-03-13",
+       "inicio": "2027-03-09",
+       "fim": "2027-03-20",
        "horas": 20,
        "tarefas": [
         "Estatuto e regulamento citados no edital",
@@ -7610,8 +8159,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-14",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-21",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 6 semanas",
@@ -7621,8 +8170,8 @@
       },
       {
        "titulo": "Simulados no estilo Instituto AOCP",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-04",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-11",
        "horas": 23,
        "tarefas": [
         "Fazer 2 provas anteriores da Instituto AOCP para cargo parecido, cronometradas",
@@ -7644,8 +8193,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-05",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-12",
+       "fim": "2027-04-18",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -7717,13 +8266,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 14.1,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-04",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -7744,8 +8293,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-26",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -7772,8 +8321,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-20",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-10",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -7789,8 +8338,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-20",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -7807,8 +8356,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-02-21",
-       "fim": "2027-03-12",
+       "inicio": "2027-02-28",
+       "fim": "2027-03-19",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -7825,8 +8374,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-03-13",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-20",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -7842,8 +8391,8 @@
       },
       {
        "titulo": "Simulados no estilo Marinha do Brasil",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 28,
        "tarefas": [
         "Montar o simulado no formato do edital: Prova objetiva + redação + títulos; TAF e inspeção de saúde.",
@@ -7866,8 +8415,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -7939,13 +8488,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 14.1,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-04",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -7966,8 +8515,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-26",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -7994,8 +8543,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-20",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-10",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -8011,8 +8560,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-20",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -8029,8 +8578,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-02-21",
-       "fim": "2027-03-12",
+       "inicio": "2027-02-28",
+       "fim": "2027-03-19",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -8047,8 +8596,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-03-13",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-20",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -8064,8 +8613,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -8087,8 +8636,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -8162,13 +8711,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 14.1,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-04",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -8189,8 +8738,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-26",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -8217,8 +8766,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-20",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-10",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -8234,8 +8783,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-20",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -8252,8 +8801,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-02-21",
-       "fim": "2027-03-12",
+       "inicio": "2027-02-28",
+       "fim": "2027-03-19",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -8270,8 +8819,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-03-13",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-20",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -8287,8 +8836,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -8310,8 +8859,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -8338,13 +8887,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 9.6,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -8365,8 +8914,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-02",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-09",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -8382,8 +8931,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-02-03",
-       "fim": "2027-02-13",
+       "inicio": "2027-02-10",
+       "fim": "2027-02-20",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -8399,8 +8948,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-02-14",
-       "fim": "2027-02-28",
+       "inicio": "2027-02-21",
+       "fim": "2027-03-07",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -8417,8 +8966,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-03-01",
-       "fim": "2027-03-14",
+       "inicio": "2027-03-08",
+       "fim": "2027-03-21",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -8434,8 +8983,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-03-15",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-22",
+       "fim": "2027-03-29",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -8445,8 +8994,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-04",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-11",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -8468,8 +9017,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-05",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-12",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -8540,13 +9089,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 12.2,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -8568,8 +9117,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-10",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-17",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -8590,8 +9139,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-02-11",
-       "fim": "2027-03-10",
+       "inicio": "2027-02-18",
+       "fim": "2027-03-17",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -8607,8 +9156,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-03-11",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-18",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -8624,8 +9173,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -8647,8 +9196,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -8677,13 +9226,13 @@
      ],
      "totalHoras": 262,
      "horasSemana": 16.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-10",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-17",
        "horas": 50,
        "tarefas": [
         "Interpretação e gramática em contexto",
@@ -8705,8 +9254,8 @@
       },
       {
        "titulo": "Engenharia de software e programação",
-       "inicio": "2027-01-11",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-18",
+       "fim": "2027-02-10",
        "horas": 55,
        "tarefas": [
         "Scrum, Kanban, UML e testes",
@@ -8728,8 +9277,8 @@
       },
       {
        "titulo": "Banco de dados e SQL",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-23",
        "horas": 30,
        "tarefas": [
         "Modelagem, normalização, transações",
@@ -8750,8 +9299,8 @@
       },
       {
        "titulo": "Redes, nuvem e DevOps",
-       "inicio": "2027-02-17",
-       "fim": "2027-03-01",
+       "inicio": "2027-02-24",
+       "fim": "2027-03-08",
        "horas": 30,
        "tarefas": [
         "TCP/IP, DNS, HTTP, VPN",
@@ -8767,8 +9316,8 @@
       },
       {
        "titulo": "Segurança da informação e LGPD",
-       "inicio": "2027-03-02",
-       "fim": "2027-03-15",
+       "inicio": "2027-03-09",
+       "fim": "2027-03-22",
        "horas": 35,
        "tarefas": [
         "ISO 27001/27002, criptografia, controle de acesso",
@@ -8795,8 +9344,8 @@
       },
       {
        "titulo": "Governança e legislação do órgão",
-       "inicio": "2027-03-16",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-23",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "ITIL e COBIT no nível de conceito",
@@ -8812,8 +9361,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 32,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -8835,8 +9384,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 15,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -8909,13 +9458,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 9.6,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -8936,8 +9485,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-02",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-09",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -8953,8 +9502,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-02-03",
-       "fim": "2027-02-13",
+       "inicio": "2027-02-10",
+       "fim": "2027-02-20",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -8970,8 +9519,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-02-14",
-       "fim": "2027-02-28",
+       "inicio": "2027-02-21",
+       "fim": "2027-03-07",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -8988,8 +9537,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-03-01",
-       "fim": "2027-03-14",
+       "inicio": "2027-03-08",
+       "fim": "2027-03-21",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -9005,8 +9554,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-03-15",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-22",
+       "fim": "2027-03-29",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -9016,8 +9565,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-04",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-11",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -9039,8 +9588,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-05",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-12",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -9066,13 +9615,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 12.2,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -9094,8 +9643,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-10",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-17",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -9116,8 +9665,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-02-11",
-       "fim": "2027-03-10",
+       "inicio": "2027-02-18",
+       "fim": "2027-03-17",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -9133,8 +9682,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-03-11",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-18",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -9150,8 +9699,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -9173,8 +9722,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -9203,13 +9752,13 @@
      ],
      "totalHoras": 262,
      "horasSemana": 16.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-10",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-17",
        "horas": 50,
        "tarefas": [
         "Interpretação e gramática em contexto",
@@ -9231,8 +9780,8 @@
       },
       {
        "titulo": "Engenharia de software e programação",
-       "inicio": "2027-01-11",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-18",
+       "fim": "2027-02-10",
        "horas": 55,
        "tarefas": [
         "Scrum, Kanban, UML e testes",
@@ -9254,8 +9803,8 @@
       },
       {
        "titulo": "Banco de dados e SQL",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-23",
        "horas": 30,
        "tarefas": [
         "Modelagem, normalização, transações",
@@ -9276,8 +9825,8 @@
       },
       {
        "titulo": "Redes, nuvem e DevOps",
-       "inicio": "2027-02-17",
-       "fim": "2027-03-01",
+       "inicio": "2027-02-24",
+       "fim": "2027-03-08",
        "horas": 30,
        "tarefas": [
         "TCP/IP, DNS, HTTP, VPN",
@@ -9293,8 +9842,8 @@
       },
       {
        "titulo": "Segurança da informação e LGPD",
-       "inicio": "2027-03-02",
-       "fim": "2027-03-15",
+       "inicio": "2027-03-09",
+       "fim": "2027-03-22",
        "horas": 35,
        "tarefas": [
         "ISO 27001/27002, criptografia, controle de acesso",
@@ -9321,8 +9870,8 @@
       },
       {
        "titulo": "Governança e legislação do órgão",
-       "inicio": "2027-03-16",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-23",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "ITIL e COBIT no nível de conceito",
@@ -9338,8 +9887,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 32,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -9361,8 +9910,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 15,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -9434,13 +9983,13 @@
      ],
      "totalHoras": 262,
      "horasSemana": 16.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-10",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-17",
        "horas": 50,
        "tarefas": [
         "Interpretação e gramática em contexto",
@@ -9462,8 +10011,8 @@
       },
       {
        "titulo": "Engenharia de software e programação",
-       "inicio": "2027-01-11",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-18",
+       "fim": "2027-02-10",
        "horas": 55,
        "tarefas": [
         "Scrum, Kanban, UML e testes",
@@ -9485,8 +10034,8 @@
       },
       {
        "titulo": "Banco de dados e SQL",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-23",
        "horas": 30,
        "tarefas": [
         "Modelagem, normalização, transações",
@@ -9507,8 +10056,8 @@
       },
       {
        "titulo": "Redes, nuvem e DevOps",
-       "inicio": "2027-02-17",
-       "fim": "2027-03-01",
+       "inicio": "2027-02-24",
+       "fim": "2027-03-08",
        "horas": 30,
        "tarefas": [
         "TCP/IP, DNS, HTTP, VPN",
@@ -9524,8 +10073,8 @@
       },
       {
        "titulo": "Segurança da informação e LGPD",
-       "inicio": "2027-03-02",
-       "fim": "2027-03-15",
+       "inicio": "2027-03-09",
+       "fim": "2027-03-22",
        "horas": 35,
        "tarefas": [
         "ISO 27001/27002, criptografia, controle de acesso",
@@ -9552,8 +10101,8 @@
       },
       {
        "titulo": "Governança e legislação do órgão",
-       "inicio": "2027-03-16",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-23",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "ITIL e COBIT no nível de conceito",
@@ -9569,8 +10118,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 32,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -9592,8 +10141,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 15,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -9666,13 +10215,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 14.1,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-04",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -9693,8 +10242,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-26",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -9721,8 +10270,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-20",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-10",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -9738,8 +10287,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-20",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -9756,8 +10305,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-02-21",
-       "fim": "2027-03-12",
+       "inicio": "2027-02-28",
+       "fim": "2027-03-19",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -9774,8 +10323,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-03-13",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-20",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -9791,8 +10340,8 @@
       },
       {
        "titulo": "Simulados no estilo FGV",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 28,
        "tarefas": [
         "Fazer 2 provas anteriores da FGV para cargo parecido, cronometradas",
@@ -9814,8 +10363,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -9889,13 +10438,13 @@
      ],
      "totalHoras": 311,
      "horasSemana": 19.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e interpretação",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Interpretação e reescrita de frases",
@@ -9917,8 +10466,8 @@
       },
       {
        "titulo": "Informática e raciocínio lógico",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-25",
        "horas": 35,
        "tarefas": [
         "Segurança, redes, nuvem e Office",
@@ -9940,8 +10489,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-14",
        "horas": 55,
        "tarefas": [
         "Art. 5º e art. 144 na lei seca",
@@ -9963,8 +10512,8 @@
       },
       {
        "titulo": "Penal e Processo Penal",
-       "inicio": "2027-02-08",
-       "fim": "2027-03-02",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-09",
        "horas": 65,
        "tarefas": [
         "Teoria do crime e crimes em espécie",
@@ -9991,8 +10540,8 @@
       },
       {
        "titulo": "Legislação especial, Direitos Humanos e lei do estado",
-       "inicio": "2027-03-03",
-       "fim": "2027-03-16",
+       "inicio": "2027-03-10",
+       "fim": "2027-03-23",
        "horas": 40,
        "tarefas": [
         "Drogas, desarmamento, abuso de autoridade, Maria da Penha",
@@ -10009,8 +10558,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-17",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-24",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 8 semanas",
@@ -10020,8 +10569,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 38,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -10043,8 +10592,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 18,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -10118,13 +10667,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 9.6,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -10145,8 +10694,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-02",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-09",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -10162,8 +10711,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-02-03",
-       "fim": "2027-02-13",
+       "inicio": "2027-02-10",
+       "fim": "2027-02-20",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -10179,8 +10728,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-02-14",
-       "fim": "2027-02-28",
+       "inicio": "2027-02-21",
+       "fim": "2027-03-07",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -10197,8 +10746,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-03-01",
-       "fim": "2027-03-14",
+       "inicio": "2027-03-08",
+       "fim": "2027-03-21",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -10214,8 +10763,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-03-15",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-22",
+       "fim": "2027-03-29",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -10225,8 +10774,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-04",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-11",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -10248,8 +10797,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-05",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-12",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -10276,13 +10825,13 @@
      ],
      "totalHoras": 159,
      "horasSemana": 9.9,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e matemática",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-17",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-24",
        "horas": 40,
        "tarefas": [
         "Interpretação e gramática",
@@ -10304,8 +10853,8 @@
       },
       {
        "titulo": "Hardware, Windows e Linux",
-       "inicio": "2027-01-18",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-25",
+       "fim": "2027-02-14",
        "horas": 30,
        "tarefas": [
         "Componentes, montagem e manutenção",
@@ -10321,8 +10870,8 @@
       },
       {
        "titulo": "Redes e segurança",
-       "inicio": "2027-02-08",
-       "fim": "2027-02-25",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-04",
        "horas": 25,
        "tarefas": [
         "Modelo TCP/IP, cabeamento, Wi-Fi, IP",
@@ -10338,8 +10887,8 @@
       },
       {
        "titulo": "Office, suporte e noções de programação",
-       "inicio": "2027-02-26",
-       "fim": "2027-03-15",
+       "inicio": "2027-03-05",
+       "fim": "2027-03-22",
        "horas": 25,
        "tarefas": [
         "Planilhas e editores",
@@ -10356,8 +10905,8 @@
       },
       {
        "titulo": "Legislação local",
-       "inicio": "2027-03-16",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-23",
+       "fim": "2027-03-29",
        "horas": 10,
        "tarefas": [
         "Estatuto do servidor e lei orgânica do município"
@@ -10366,8 +10915,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 20,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -10389,8 +10938,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -10419,13 +10968,13 @@
      ],
      "totalHoras": 226,
      "horasSemana": 14.1,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-04",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-11",
        "horas": 30,
        "tarefas": [
         "Interpretação e gramática",
@@ -10446,8 +10995,8 @@
       },
       {
        "titulo": "SUS e saúde coletiva",
-       "inicio": "2027-01-05",
-       "fim": "2027-01-19",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-26",
        "horas": 30,
        "tarefas": [
         "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
@@ -10474,8 +11023,8 @@
       },
       {
        "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
-       "inicio": "2027-01-20",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-10",
        "horas": 30,
        "tarefas": [
         "Código de Ética do COFFITO",
@@ -10491,8 +11040,8 @@
       },
       {
        "titulo": "Cardiorrespiratória e UTI",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-20",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-27",
        "horas": 35,
        "tarefas": [
         "Ventilação mecânica e desmame",
@@ -10509,8 +11058,8 @@
       },
       {
        "titulo": "Neuro e traumato-ortopédica",
-       "inicio": "2027-02-21",
-       "fim": "2027-03-12",
+       "inicio": "2027-02-28",
+       "fim": "2027-03-19",
        "horas": 40,
        "tarefas": [
         "AVC, lesão medular, Parkinson",
@@ -10527,8 +11076,8 @@
       },
       {
        "titulo": "Mulher, pediatria, geriatria e órgão",
-       "inicio": "2027-03-13",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-20",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Gestação, neonatal, idoso",
@@ -10544,8 +11093,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 28,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -10567,8 +11116,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 13,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -10639,13 +11188,13 @@
      ],
      "totalHoras": 153,
      "horasSemana": 9.6,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -10666,8 +11215,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-02",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-09",
        "horas": 25,
        "tarefas": [
         "Porcentagem, regra de três, juros simples",
@@ -10683,8 +11232,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-02-03",
-       "fim": "2027-02-13",
+       "inicio": "2027-02-10",
+       "fim": "2027-02-20",
        "horas": 15,
        "tarefas": [
         "Word, Excel, internet e e-mail",
@@ -10700,8 +11249,8 @@
       },
       {
        "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-02-14",
-       "fim": "2027-02-28",
+       "inicio": "2027-02-21",
+       "fim": "2027-03-07",
        "horas": 20,
        "tarefas": [
         "Organização, atendimento ao público",
@@ -10718,8 +11267,8 @@
       },
       {
        "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-03-01",
-       "fim": "2027-03-14",
+       "inicio": "2027-03-08",
+       "fim": "2027-03-21",
        "horas": 20,
        "tarefas": [
         "Princípios da administração (art. 37)",
@@ -10735,8 +11284,8 @@
       },
       {
        "titulo": "Conhecimentos gerais",
-       "inicio": "2027-03-15",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-22",
+       "fim": "2027-03-29",
        "horas": 10,
        "tarefas": [
         "História, geografia e economia do município e do estado",
@@ -10746,8 +11295,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-04",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-11",
        "horas": 19,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -10769,8 +11318,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-05",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-12",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -10796,13 +11345,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 12.2,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -10824,8 +11373,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-10",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-17",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -10846,8 +11395,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-02-11",
-       "fim": "2027-03-10",
+       "inicio": "2027-02-18",
+       "fim": "2027-03-17",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -10863,8 +11412,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-03-11",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-18",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -10880,8 +11429,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -10903,8 +11452,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -10978,13 +11527,13 @@
      ],
      "totalHoras": 262,
      "horasSemana": 16.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-10",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-17",
        "horas": 50,
        "tarefas": [
         "Interpretação e gramática em contexto",
@@ -11006,8 +11555,8 @@
       },
       {
        "titulo": "Engenharia de software e programação",
-       "inicio": "2027-01-11",
-       "fim": "2027-02-03",
+       "inicio": "2027-01-18",
+       "fim": "2027-02-10",
        "horas": 55,
        "tarefas": [
         "Scrum, Kanban, UML e testes",
@@ -11029,8 +11578,8 @@
       },
       {
        "titulo": "Banco de dados e SQL",
-       "inicio": "2027-02-04",
-       "fim": "2027-02-16",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-23",
        "horas": 30,
        "tarefas": [
         "Modelagem, normalização, transações",
@@ -11051,8 +11600,8 @@
       },
       {
        "titulo": "Redes, nuvem e DevOps",
-       "inicio": "2027-02-17",
-       "fim": "2027-03-01",
+       "inicio": "2027-02-24",
+       "fim": "2027-03-08",
        "horas": 30,
        "tarefas": [
         "TCP/IP, DNS, HTTP, VPN",
@@ -11068,8 +11617,8 @@
       },
       {
        "titulo": "Segurança da informação e LGPD",
-       "inicio": "2027-03-02",
-       "fim": "2027-03-15",
+       "inicio": "2027-03-09",
+       "fim": "2027-03-22",
        "horas": 35,
        "tarefas": [
         "ISO 27001/27002, criptografia, controle de acesso",
@@ -11096,8 +11645,8 @@
       },
       {
        "titulo": "Governança e legislação do órgão",
-       "inicio": "2027-03-16",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-23",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "ITIL e COBIT no nível de conceito",
@@ -11113,8 +11662,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 32,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -11136,8 +11685,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 15,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -11163,13 +11712,13 @@
      ],
      "totalHoras": 195,
      "horasSemana": 12.2,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e raciocínio lógico",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-15",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-22",
        "horas": 45,
        "tarefas": [
         "Interpretação e gramática",
@@ -11191,8 +11740,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-16",
-       "fim": "2027-02-10",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-17",
        "horas": 45,
        "tarefas": [
         "Organização do Estado, art. 37 a 41",
@@ -11213,8 +11762,8 @@
       },
       {
        "titulo": "Específicas do cargo",
-       "inicio": "2027-02-11",
-       "fim": "2027-03-10",
+       "inicio": "2027-02-18",
+       "fim": "2027-03-17",
        "horas": 50,
        "tarefas": [
         "Listar o conteúdo específico do edital",
@@ -11230,8 +11779,8 @@
       },
       {
        "titulo": "Informática e legislação do órgão",
-       "inicio": "2027-03-11",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-18",
+       "fim": "2027-03-29",
        "horas": 20,
        "tarefas": [
         "Office e segurança",
@@ -11247,8 +11796,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 24,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -11270,8 +11819,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -11345,13 +11894,13 @@
      ],
      "totalHoras": 311,
      "horasSemana": 19.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e interpretação",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Interpretação e reescrita de frases",
@@ -11373,8 +11922,8 @@
       },
       {
        "titulo": "Informática e raciocínio lógico",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-25",
        "horas": 35,
        "tarefas": [
         "Segurança, redes, nuvem e Office",
@@ -11396,8 +11945,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-14",
        "horas": 55,
        "tarefas": [
         "Art. 5º e art. 144 na lei seca",
@@ -11419,8 +11968,8 @@
       },
       {
        "titulo": "Penal e Processo Penal",
-       "inicio": "2027-02-08",
-       "fim": "2027-03-02",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-09",
        "horas": 65,
        "tarefas": [
         "Teoria do crime e crimes em espécie",
@@ -11447,8 +11996,8 @@
       },
       {
        "titulo": "Legislação especial, Direitos Humanos e lei do estado",
-       "inicio": "2027-03-03",
-       "fim": "2027-03-16",
+       "inicio": "2027-03-10",
+       "fim": "2027-03-23",
        "horas": 40,
        "tarefas": [
         "Drogas, desarmamento, abuso de autoridade, Maria da Penha",
@@ -11465,8 +12014,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-17",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-24",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 8 semanas",
@@ -11476,8 +12025,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 38,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -11499,8 +12048,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 18,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -11575,13 +12124,13 @@
      ],
      "totalHoras": 311,
      "horasSemana": 19.4,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e interpretação",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-05",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-12",
        "horas": 45,
        "tarefas": [
         "Interpretação e reescrita de frases",
@@ -11603,8 +12152,8 @@
       },
       {
        "titulo": "Informática e raciocínio lógico",
-       "inicio": "2027-01-06",
-       "fim": "2027-01-18",
+       "inicio": "2027-01-13",
+       "fim": "2027-01-25",
        "horas": 35,
        "tarefas": [
         "Segurança, redes, nuvem e Office",
@@ -11626,8 +12175,8 @@
       },
       {
        "titulo": "Constitucional e Administrativo",
-       "inicio": "2027-01-19",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-26",
+       "fim": "2027-02-14",
        "horas": 55,
        "tarefas": [
         "Art. 5º e art. 144 na lei seca",
@@ -11649,8 +12198,8 @@
       },
       {
        "titulo": "Penal e Processo Penal",
-       "inicio": "2027-02-08",
-       "fim": "2027-03-02",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-09",
        "horas": 65,
        "tarefas": [
         "Teoria do crime e crimes em espécie",
@@ -11677,8 +12226,8 @@
       },
       {
        "titulo": "Legislação especial, Direitos Humanos e lei do estado",
-       "inicio": "2027-03-03",
-       "fim": "2027-03-16",
+       "inicio": "2027-03-10",
+       "fim": "2027-03-23",
        "horas": 40,
        "tarefas": [
         "Drogas, desarmamento, abuso de autoridade, Maria da Penha",
@@ -11695,8 +12244,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-17",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-24",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 8 semanas",
@@ -11706,8 +12255,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 38,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -11729,8 +12278,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 18,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -11758,13 +12307,13 @@
      ],
      "totalHoras": 189,
      "horasSemana": 11.8,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-13",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-20",
        "horas": 40,
        "tarefas": [
         "Interpretação de texto",
@@ -11786,8 +12335,8 @@
       },
       {
        "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-14",
-       "fim": "2027-01-30",
+       "inicio": "2027-01-21",
+       "fim": "2027-02-06",
        "horas": 30,
        "tarefas": [
         "Porcentagem, regra de três, frações",
@@ -11804,8 +12353,8 @@
       },
       {
        "titulo": "Informática",
-       "inicio": "2027-01-31",
-       "fim": "2027-02-08",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-15",
        "horas": 15,
        "tarefas": [
         "Windows, Office, internet e e-mail",
@@ -11821,8 +12370,8 @@
       },
       {
        "titulo": "Noções de Direito",
-       "inicio": "2027-02-09",
-       "fim": "2027-03-01",
+       "inicio": "2027-02-16",
+       "fim": "2027-03-08",
        "horas": 35,
        "tarefas": [
         "Art. 5º e art. 144 da Constituição",
@@ -11844,8 +12393,8 @@
       },
       {
        "titulo": "Legislação da corporação e do estado",
-       "inicio": "2027-03-02",
-       "fim": "2027-03-13",
+       "inicio": "2027-03-09",
+       "fim": "2027-03-20",
        "horas": 20,
        "tarefas": [
         "Estatuto e regulamento citados no edital",
@@ -11861,8 +12410,8 @@
       },
       {
        "titulo": "Redação e TAF",
-       "inicio": "2027-03-14",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-21",
+       "fim": "2027-03-29",
        "horas": 15,
        "tarefas": [
         "1 redação por semana nas últimas 6 semanas",
@@ -11872,8 +12421,8 @@
       },
       {
        "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-04",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-11",
        "horas": 23,
        "tarefas": [
         "Descobrir a banca no edital e fazer 2 provas anteriores dela",
@@ -11895,8 +12444,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-05",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-12",
+       "fim": "2027-04-18",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -11967,13 +12516,13 @@
      ],
      "totalHoras": 159,
      "horasSemana": 9.9,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-14",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-21",
        "horas": 35,
        "tarefas": [
         "Interpretação e gramática",
@@ -11994,8 +12543,8 @@
       },
       {
        "titulo": "Matemática financeira",
-       "inicio": "2027-01-15",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-22",
+       "fim": "2027-02-14",
        "horas": 35,
        "tarefas": [
         "Juros simples e compostos, descontos",
@@ -12011,8 +12560,8 @@
       },
       {
        "titulo": "Conhecimentos bancários e atualidades",
-       "inicio": "2027-02-08",
-       "fim": "2027-03-04",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-11",
        "horas": 35,
        "tarefas": [
         "Sistema Financeiro Nacional, produtos e PIX",
@@ -12033,8 +12582,8 @@
       },
       {
        "titulo": "Vendas, atendimento e informática",
-       "inicio": "2027-03-05",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-12",
+       "fim": "2027-03-29",
        "horas": 25,
        "tarefas": [
         "Técnicas de vendas, CDC e ética",
@@ -12050,8 +12599,8 @@
       },
       {
        "titulo": "Simulados no estilo Cesgranrio",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 20,
        "tarefas": [
         "Fazer 2 provas anteriores da Cesgranrio para cargo parecido, cronometradas",
@@ -12073,8 +12622,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
@@ -12101,13 +12650,13 @@
      ],
      "totalHoras": 159,
      "horasSemana": 9.9,
-     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 21/dez",
+     "referencia": "em 16 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
      "alerta": null,
      "etapas": [
       {
        "titulo": "Português e matemática",
-       "inicio": "2026-12-21",
-       "fim": "2027-01-17",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-24",
        "horas": 40,
        "tarefas": [
         "Interpretação e gramática",
@@ -12129,8 +12678,8 @@
       },
       {
        "titulo": "Hardware, Windows e Linux",
-       "inicio": "2027-01-18",
-       "fim": "2027-02-07",
+       "inicio": "2027-01-25",
+       "fim": "2027-02-14",
        "horas": 30,
        "tarefas": [
         "Componentes, montagem e manutenção",
@@ -12146,8 +12695,8 @@
       },
       {
        "titulo": "Redes e segurança",
-       "inicio": "2027-02-08",
-       "fim": "2027-02-25",
+       "inicio": "2027-02-15",
+       "fim": "2027-03-04",
        "horas": 25,
        "tarefas": [
         "Modelo TCP/IP, cabeamento, Wi-Fi, IP",
@@ -12163,8 +12712,8 @@
       },
       {
        "titulo": "Office, suporte e noções de programação",
-       "inicio": "2027-02-26",
-       "fim": "2027-03-15",
+       "inicio": "2027-03-05",
+       "fim": "2027-03-22",
        "horas": 25,
        "tarefas": [
         "Planilhas e editores",
@@ -12181,8 +12730,8 @@
       },
       {
        "titulo": "Legislação local",
-       "inicio": "2027-03-16",
-       "fim": "2027-03-22",
+       "inicio": "2027-03-23",
+       "fim": "2027-03-29",
        "horas": 10,
        "tarefas": [
         "Estatuto do servidor e lei orgânica do município"
@@ -12191,8 +12740,8 @@
       },
       {
        "titulo": "Simulados no estilo Cesgranrio",
-       "inicio": "2027-03-23",
-       "fim": "2027-04-05",
+       "inicio": "2027-03-30",
+       "fim": "2027-04-12",
        "horas": 20,
        "tarefas": [
         "Fazer 2 provas anteriores da Cesgranrio para cargo parecido, cronometradas",
@@ -12214,8 +12763,8 @@
       },
       {
        "titulo": "Reta final",
-       "inicio": "2027-04-06",
-       "fim": "2027-04-11",
+       "inicio": "2027-04-13",
+       "fim": "2027-04-18",
        "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",

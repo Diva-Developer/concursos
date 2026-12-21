@@ -1,33 +1,10 @@
 {
- "gerado_em": "2026-12-20T12:01",
+ "gerado_em": "2026-12-21T15:34",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-panelas-pe-abre-processo-seletivo-com-284-vagas-em-diversas-areas",
-   "titulo": "Prefeitura de Panelas - PE abre processo seletivo com 284 vagas em diversas áreas",
-   "orgao": "Prefeitura de Panelas",
-   "vagas": "284 vagas até R$ 3.847,97",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "20/12/2026",
-   "prazo": "2026-12-20",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2026-12-31",
-   "perfis": {
-    "adm_med": "Agente administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
@@ -168,6 +145,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude",
+   "titulo": "IFPE - PE abre processo seletivo para professores no Projeto Pronasci Juventude",
+   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
+   "vagas": "Cadastro de reserva, bolsa de R$ 50,00 por hora",
+   "cargos": "Professor",
+   "nivel": "Técnico / Superior",
+   "prazo_txt": "27/12/2026",
+   "prazo": "2026-12-27",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Assistente Administrativo"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas",
    "titulo": "Câmara de Ipubi - PE abre concurso público com 7 vagas imediatas",
    "orgao": "Câmara de Ipubi",
@@ -290,30 +290,30 @@
   },
   {
    "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000",
-   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 40 vagas e salários de até R$ 14.000,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
    "orgao": "Prefeitura de Gurjão",
-   "vagas": "42 vagas até R$ 14.000,00",
+   "vagas": "42 vagas até R$ 6.400,00",
    "cargos": "Vários Cargos",
    "nivel": "Fundamental / Médio / Técnico / Superior",
    "prazo_txt": "07/01/2027",
    "prazo": "2027-01-07",
    "st": "aberto",
+   "lida": true,
    "banca": null,
-   "prova": "2027-02-21",
    "perfis": {
     "seg_med": "Vigilante",
     "ti_sup": "Analista de Tecnologia da Informação",
     "adm_med": "Agente Administrativo"
    },
-   "lida": true,
+   "prova": "2027-02-21",
    "local": true,
    "areas": [
     "adm",
     "seg",
     "ti"
    ],
-   "novo": false
+   "novo": true
   },
   {
    "uf": "PE",
@@ -360,6 +360,33 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-prorroga-inscricoes-de-concurso-publico",
+   "titulo": "Prefeitura de Custódia - PE prorroga inscrições de concurso público",
+   "orgao": "Prefeitura de Custódia",
+   "vagas": "384 vagas até R$ 8.000,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "prazo_txt": "Prorrogado até 08/01/2027",
+   "prazo": "2027-01-08",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Soldador",
+    "fis": "Fisioterapeuta",
+    "adm_med": "Agente Administrativo"
+   },
+   "prova": "2027-01-24",
+   "local": true,
+   "areas": [
+    "adm",
+    "fis",
+    "seg"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -441,7 +468,7 @@
    "vagas": "18 vagas até R$ 1.850,00",
    "cargos": "Professor regente",
    "nivel": "Superior",
-   "prazo_txt": "21/12/2026 a 10/01/2027",
+   "prazo_txt": "10/01/2027",
    "prazo": "2027-01-10",
    "st": "aberto",
    "banca": null,
@@ -581,7 +608,7 @@
    "vagas": "146 vagas até R$ 22.921,71",
    "cargos": "Auditor-Fiscal da Receita Federal do Brasil, Analista-Tributário da Receita Federal do Brasil",
    "nivel": "Superior",
-   "prazo_txt": "21/12/2026 a 04/02/2027",
+   "prazo_txt": "04/02/2027",
    "prazo": "2027-02-04",
    "st": "aberto",
    "banca": "FGV",
