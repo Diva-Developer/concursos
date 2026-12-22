@@ -1,33 +1,10 @@
 {
- "gerado_em": "2026-12-21T15:34",
+ "gerado_em": "2026-12-22T13:28",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
-   "titulo": "Prefeitura de Triunfo - PE abre seleção com 11 vagas de nível superior na saúde",
-   "orgao": "Prefeitura de Triunfo",
-   "vagas": "11 vagas até R$ 3.500,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Superior",
-   "prazo_txt": "21/12/2026",
-   "prazo": "2026-12-21",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2026-12-22",
-   "perfis": {
-    "fis": "Fisioterapia"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "fis"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-e-esportes-de-bonito-pe-abre-221-vagas-em-diversas-funcoes",
@@ -154,17 +131,17 @@
    "prazo_txt": "27/12/2026",
    "prazo": "2026-12-27",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Assistente Administrativo"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -218,6 +195,29 @@
     "ti"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-santa-luzia-pb-abre-vagas-para-gestor-escolar",
+   "titulo": "Secretaria Municipal de Educação de Santa Luzia - PB abre vagas para gestor escolar",
+   "orgao": "Secretaria Municipal de Educação de Santa Luzia",
+   "vagas": "7 vagas",
+   "cargos": "Gestor Escolar",
+   "nivel": "Superior",
+   "prazo_txt": "30/12/2026",
+   "prazo": "2026-12-30",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "prova": "2027-01-11",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -289,6 +289,29 @@
    "novo": false
   },
   {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-oroco-pe-abre-selecao-com-107-vagas-para-a-educacao",
+   "titulo": "Prefeitura de Orocó - PE abre seleção com 107 vagas para a Educação",
+   "orgao": "Prefeitura de Orocó",
+   "vagas": "107 vagas até R$ 2.026,49",
+   "cargos": "Auxiliar Educacional, Professor",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "23/12/2026 a 05/01/2027",
+   "prazo": "2027-01-05",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
    "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
@@ -299,21 +322,21 @@
    "prazo_txt": "07/01/2027",
    "prazo": "2027-01-07",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-21",
    "perfis": {
     "seg_med": "Vigilante",
     "ti_sup": "Analista de Tecnologia da Informação",
     "adm_med": "Agente Administrativo"
    },
-   "prova": "2027-02-21",
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "seg",
     "ti"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -372,21 +395,21 @@
    "prazo_txt": "Prorrogado até 08/01/2027",
    "prazo": "2027-01-08",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-01-24",
    "perfis": {
     "seg_med": "Soldador",
     "fis": "Fisioterapeuta",
     "adm_med": "Agente Administrativo"
    },
-   "prova": "2027-01-24",
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "fis",
     "seg"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -601,27 +624,27 @@
    "novo": false
   },
   {
-   "uf": "BR",
-   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
-   "titulo": "Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71",
-   "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
-   "vagas": "146 vagas até R$ 22.921,71",
-   "cargos": "Auditor-Fiscal da Receita Federal do Brasil, Analista-Tributário da Receita Federal do Brasil",
-   "nivel": "Superior",
-   "prazo_txt": "04/02/2027",
-   "prazo": "2027-02-04",
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/uepb-pb-abre-selecoes-para-20-vagas-com-salarios-de-ate-4757",
+   "titulo": "UEPB - PB abre seleções para 20 vagas com salários de até R$ 4.757,47",
+   "orgao": "UEPB - Universidade Estadual da Paraíba",
+   "vagas": "20 vagas até R$ 4.757,47",
+   "cargos": "Vários Cargos",
+   "nivel": "Médio / Técnico / Superior",
+   "prazo_txt": "23/12/2026 a 18/01/2027",
+   "prazo": "2027-01-18",
    "st": "aberto",
-   "banca": "FGV",
-   "prova": "2027-03-21",
-   "perfis": {
-    "geral_sup": "Auditor"
-   },
    "lida": true,
+   "banca": "CPCon/UEPB",
+   "perfis": {
+    "adm_med": "Assistente Administrativo"
+   },
+   "prova": "2027-02-14",
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": false
+   "novo": true
   },
   {
    "uf": "PE",
