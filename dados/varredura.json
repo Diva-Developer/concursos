@@ -1,33 +1,10 @@
 {
- "gerado_em": "2026-12-22T13:28",
+ "gerado_em": "2026-12-23T13:15",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-e-esportes-de-bonito-pe-abre-221-vagas-em-diversas-funcoes",
-   "titulo": "Secretaria de Educação e Esportes de Bonito - PE abre 221 vagas em diversas funções",
-   "orgao": "Secretaria de Educação e Esportes de Bonito",
-   "vagas": "221 vagas até R$ 5.130,63",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "22/12/2026",
-   "prazo": "2026-12-22",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Agente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/pmpb-pb-abre-concurso-publico-para-o-quadro-de-oficiais-com-30-vagas",
@@ -168,6 +145,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/pge-pe-abre-processo-seletivo-para-estagio-em-direito-com-26-vagas",
+   "titulo": "PGE - PE abre processo seletivo para estágio em Direito com 26 vagas",
+   "orgao": "PGE - Procuradoria-Geral do Estado de Pernambuco",
+   "vagas": "26 vagas até R$ 1.300,00",
+   "cargos": "Estagiário",
+   "nivel": "Superior",
+   "prazo_txt": "28/12/2026",
+   "prazo": "2026-12-28",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Procuradoria"
+   },
+   "prova": "2027-02-14",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas",
    "titulo": "Prefeitura de Moreilândia - PE abre concursos com vagas em diversas áreas",
    "orgao": "Prefeitura de Moreilândia",
@@ -197,6 +197,29 @@
    "novo": false
   },
   {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-abre-selecao-com-100-vagas-para-apoio-escolar",
+   "titulo": "Prefeitura do Paulista - PE abre seleção com 100 vagas para apoio escolar",
+   "orgao": "Prefeitura do Paulista",
+   "vagas": "100 vagas até R$ 1.800,00",
+   "cargos": "Profissional de Apoio Escolar",
+   "nivel": "Ensino Médio",
+   "prazo_txt": "29/12/2026",
+   "prazo": "2026-12-29",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-santa-luzia-pb-abre-vagas-para-gestor-escolar",
    "titulo": "Secretaria Municipal de Educação de Santa Luzia - PB abre vagas para gestor escolar",
@@ -207,17 +230,17 @@
    "prazo_txt": "30/12/2026",
    "prazo": "2026-12-30",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-01-11",
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": "2027-01-11",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -296,7 +319,30 @@
    "vagas": "107 vagas até R$ 2.026,49",
    "cargos": "Auxiliar Educacional, Professor",
    "nivel": "Médio / Superior",
-   "prazo_txt": "23/12/2026 a 05/01/2027",
+   "prazo_txt": "05/01/2027",
+   "prazo": "2027-01-05",
+   "st": "aberto",
+   "banca": null,
+   "prova": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "lida": true,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-casinhas-pe-abre-23-vagas-para-profissionais-de-saude-de-niveis-tecnico-e-superior",
+   "titulo": "Prefeitura de Casinhas - PE abre 23 vagas para profissionais de saúde de níveis técnico e superior",
+   "orgao": "Secretaria Municipal de Saúde de Casinhas",
+   "vagas": "23 vagas até R$ 2.200,00 por plantão",
+   "cargos": "Técnico de Enfermagem, Médico",
+   "nivel": "Técnico / Superior",
+   "prazo_txt": "05/01/2027",
    "prazo": "2027-01-05",
    "st": "aberto",
    "lida": true,
@@ -369,7 +415,7 @@
    "vagas": "50 vagas",
    "cargos": "Cuidador Escolar (Profissional de Apoio)",
    "nivel": "Ensino Médio",
-   "prazo_txt": "23/12/2026 a 08/01/2027",
+   "prazo_txt": "08/01/2027",
    "prazo": "2027-01-08",
    "st": "aberto",
    "banca": null,
@@ -631,15 +677,110 @@
    "vagas": "20 vagas até R$ 4.757,47",
    "cargos": "Vários Cargos",
    "nivel": "Médio / Técnico / Superior",
-   "prazo_txt": "23/12/2026 a 18/01/2027",
+   "prazo_txt": "18/01/2027",
    "prazo": "2027-01-18",
+   "st": "aberto",
+   "banca": "CPCon/UEPB",
+   "prova": "2027-02-14",
+   "perfis": {
+    "adm_med": "Assistente Administrativo"
+   },
+   "lida": true,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-guarda-civil-municipal",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições para Guarda Civil Municipal",
+   "orgao": "Prefeitura de Campina Grande",
+   "vagas": "30 vagas até R$ 3.071,68",
+   "cargos": "Guarda Civil Municipal",
+   "nivel": "Ensino Médio",
+   "prazo_txt": "Reaberto até 20/01/2027",
+   "prazo": "2027-01-20",
+   "st": "aberto",
+   "lida": true,
+   "banca": "Idecan",
+   "perfis": {
+    "seg_med": "Guarda Civil Municipal"
+   },
+   "prova": "2027-02-28",
+   "local": true,
+   "areas": [
+    "seg"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-concurso-publico",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições para concurso público",
+   "orgao": "Prefeitura de Campina Grande",
+   "vagas": "935 vagas até R$ 8.816,66",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "prazo_txt": "Reaberto até 20/01/2027",
+   "prazo": "2027-01-20",
+   "st": "aberto",
+   "lida": true,
+   "banca": "Idecan",
+   "perfis": {
+    "fis": "Fisioterapeuta do Trabalho",
+    "adm_med": "Agente Administrativo",
+    "geral_sup": "Administrador"
+   },
+   "prova": "2027-02-21",
+   "local": true,
+   "areas": [
+    "adm",
+    "fis"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-de-concurso-publico-para-agente-de-transito",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições de concurso público para Agente de Trânsito",
+   "orgao": "Prefeitura de Campina Grande",
+   "vagas": "40 vagas até R$ 3.170,83",
+   "cargos": "Agente de Trânsito",
+   "nivel": "Superior",
+   "prazo_txt": "Reaberto até 20/01/2027",
+   "prazo": "2027-01-20",
+   "st": "aberto",
+   "lida": true,
+   "banca": "Idecan",
+   "perfis": {
+    "seg_med": "Agente de Trânsito"
+   },
+   "prova": "2027-02-28",
+   "local": true,
+   "areas": [
+    "seg"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras",
+   "titulo": "UEPB - PB abre processo seletivo para professor substituto de Letras",
+   "orgao": "UEPB - Universidade Estadual da Paraíba",
+   "vagas": "1 vaga até R$ 4.815,68",
+   "cargos": "Professor Substituto",
+   "nivel": "Superior",
+   "prazo_txt": "25/01 a 05/02/2027",
+   "prazo": "2027-02-05",
    "st": "aberto",
    "lida": true,
    "banca": "CPCon/UEPB",
    "perfis": {
-    "adm_med": "Assistente Administrativo"
+    "geral_sup": "Cargos gerais do edital"
    },
-   "prova": "2027-02-14",
+   "prova": "2027-02-15",
    "local": true,
    "areas": [
     "adm"

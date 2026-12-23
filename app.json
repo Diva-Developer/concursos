@@ -1,7 +1,7 @@
 {
- "geradoEm": "2026-12-22T13:28",
+ "geradoEm": "2026-12-23T13:15",
  "curadoria": "2026-10-22",
- "varredura": "2026-12-22T13:28",
+ "varredura": "2026-12-23T13:15",
  "inicioPlano": "2026-12-28",
  "grupos": [
   {
@@ -455,7 +455,7 @@
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "Secretaria Municipal de Educação de Santa Luzia - PB abre vagas para gestor escolar",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
@@ -1916,14 +1916,14 @@
    "vagas": "20 vagas",
    "salario": "até R$ 4.757,47",
    "salarioMax": 4757,
-   "inscricoes": "23/12/2026 a 18/01/2027",
+   "inscricoes": "18/01/2027",
    "prazo": "2027-01-18",
    "prova": "2027-02-14",
    "previsao": null,
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "UEPB - PB abre seleções para 20 vagas com salários de até R$ 4.757,47",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
@@ -2080,6 +2080,1117 @@
        "inicio": "2027-02-11",
        "fim": "2027-02-13",
        "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdc76c6",
+   "nome": "Prefeitura de Campina Grande",
+   "uf": "PB",
+   "cidade": "Campina Grande",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "seg"
+   ],
+   "cargos": [
+    "Guarda Civil Municipal"
+   ],
+   "banca": "Idecan",
+   "bancaFormato": "Múltipla escolha, 4 ou 5 alternativas",
+   "bancaDicas": [
+    "Cobrança próxima da lei seca",
+    "Legislação local tem peso"
+   ],
+   "bancaProvas": "https://idecan.org.br/",
+   "nivel": "Ensino Médio",
+   "vagas": "30 vagas",
+   "salario": "até R$ 3.071,68",
+   "salarioMax": 3071,
+   "inscricoes": "Reaberto até 20/01/2027",
+   "prazo": "2027-01-20",
+   "prova": "2027-02-28",
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "Prefeitura de Campina Grande - PB reabre inscrições para Guarda Civil Municipal",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-guarda-civil-municipal"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "seg_med",
+     "cargo": "Guarda Civil Municipal",
+     "nome": "Segurança de nível médio (Soldado, Guarda, Agente de Trânsito)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática",
+      "Noções de Direito Constitucional (art. 5º e 144)",
+      "Noções de Direito Penal e Direitos Humanos",
+      "Estatuto da corporação ou do município",
+      "História e geografia do estado",
+      "Redação (PM)",
+      "TAF"
+     ],
+     "totalHoras": 189,
+     "horasSemana": 21.3,
+     "referencia": "até a prova em 28/fev/2027, começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 40,
+       "tarefas": [
+        "Interpretação de texto",
+        "Gramática: concordância, crase, pontuação",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-19",
+       "horas": 30,
+       "tarefas": [
+        "Porcentagem, regra de três, frações",
+        "Lógica básica e sequências",
+        "100 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-20",
+       "fim": "2027-01-24",
+       "horas": 15,
+       "tarefas": [
+        "Windows, Office, internet e e-mail",
+        "Segurança básica: vírus, backup, senhas"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito",
+       "inicio": "2027-01-25",
+       "fim": "2027-02-04",
+       "horas": 35,
+       "tarefas": [
+        "Art. 5º e art. 144 da Constituição",
+        "Crimes contra a pessoa e o patrimônio (noções)",
+        "Direitos Humanos e uso da força"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Código Penal",
+         "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Legislação da corporação e do estado",
+       "inicio": "2027-02-05",
+       "fim": "2027-02-11",
+       "horas": 20,
+       "tarefas": [
+        "Estatuto e regulamento citados no edital",
+        "História e geografia do estado"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Redação e TAF",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-16",
+       "horas": 15,
+       "tarefas": [
+        "1 redação por semana nas últimas 6 semanas",
+        "Treino físico 3x por semana desde o início"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo Idecan",
+       "inicio": "2027-02-17",
+       "fim": "2027-02-23",
+       "horas": 23,
+       "tarefas": [
+        "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-24",
+       "fim": "2027-02-27",
+       "horas": 11,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdc76c6",
+   "nome": "Prefeitura de Campina Grande",
+   "uf": "PB",
+   "cidade": "Campina Grande",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm",
+    "fis"
+   ],
+   "cargos": [
+    "Fisioterapeuta do Trabalho",
+    "Agente Administrativo",
+    "Administrador"
+   ],
+   "banca": "Idecan",
+   "bancaFormato": "Múltipla escolha, 4 ou 5 alternativas",
+   "bancaDicas": [
+    "Cobrança próxima da lei seca",
+    "Legislação local tem peso"
+   ],
+   "bancaProvas": "https://idecan.org.br/",
+   "nivel": "Fundamental / Médio / Técnico / Superior",
+   "vagas": "935 vagas",
+   "salario": "até R$ 8.816,66",
+   "salarioMax": 8816,
+   "inscricoes": "Reaberto até 20/01/2027",
+   "prazo": "2027-01-20",
+   "prova": "2027-02-21",
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "Prefeitura de Campina Grande - PB reabre inscrições para concurso público",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-concurso-publico"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "fis",
+     "cargo": "Fisioterapeuta do Trabalho",
+     "nome": "Fisioterapeuta",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Legislação do SUS (Lei 8.080, 8.142, Decreto 7.508)",
+      "Ética profissional (COFFITO)",
+      "Anatomia, fisiologia e cinesiologia",
+      "Fisioterapia cardiorrespiratória e UTI",
+      "Neurofuncional",
+      "Traumato-ortopédica",
+      "Saúde da mulher, pediatria e geriatria",
+      "Saúde coletiva",
+      "Legislação do órgão (EBSERH, município)"
+     ],
+     "totalHoras": 226,
+     "horasSemana": 28.8,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 28,8 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-03",
+       "horas": 30,
+       "tarefas": [
+        "Interpretação e gramática",
+        "100 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "SUS e saúde coletiva",
+       "inicio": "2027-01-04",
+       "fim": "2027-01-11",
+       "horas": 30,
+       "tarefas": [
+        "Leis 8.080 e 8.142 e Decreto 7.508 na íntegra",
+        "Princípios e diretrizes, atenção básica",
+        "100 questões de SUS"
+       ],
+       "fontes": [
+        {
+         "nome": "Lei 8.080/1990 (SUS)",
+         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Lei 8.142/1990",
+         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Decreto 7.508/2011",
+         "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Ética e base (anatomia, fisiologia, cinesiologia)",
+       "inicio": "2027-01-12",
+       "fim": "2027-01-18",
+       "horas": 30,
+       "tarefas": [
+        "Código de Ética do COFFITO",
+        "Avaliação, cinesiologia e recursos terapêuticos"
+       ],
+       "fontes": [
+        {
+         "nome": "Código de Ética (COFFITO 424/2013)",
+         "url": "https://www.coffito.gov.br/nsite/?p=3187",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Cardiorrespiratória e UTI",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-26",
+       "horas": 35,
+       "tarefas": [
+        "Ventilação mecânica e desmame",
+        "Gasometria e oxigenoterapia",
+        "80 questões"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Neuro e traumato-ortopédica",
+       "inicio": "2027-01-27",
+       "fim": "2027-02-05",
+       "horas": 40,
+       "tarefas": [
+        "AVC, lesão medular, Parkinson",
+        "Fraturas, lesões esportivas, pós-operatório",
+        "80 questões"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Mulher, pediatria, geriatria e órgão",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-10",
+       "horas": 20,
+       "tarefas": [
+        "Gestação, neonatal, idoso",
+        "Legislação do órgão citada no edital"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Simulados no estilo Idecan",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
+       "horas": 28,
+       "tarefas": [
+        "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-18",
+       "fim": "2027-02-20",
+       "horas": 13,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    },
+    {
+     "perfil": "adm_med",
+     "cargo": "Agente Administrativo",
+     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática (Office)",
+      "Noções de Administração e arquivologia",
+      "Redação oficial e atendimento",
+      "Noções de Direito Constitucional e Administrativo",
+      "Estatuto do servidor e lei orgânica",
+      "Conhecimentos gerais do município e do estado"
+     ],
+     "totalHoras": 153,
+     "horasSemana": 19.5,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 35,
+       "tarefas": [
+        "Interpretação e gramática",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
+       "horas": 25,
+       "tarefas": [
+        "Porcentagem, regra de três, juros simples",
+        "Lógica e sequências"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
+       "horas": 15,
+       "tarefas": [
+        "Word, Excel, internet e e-mail",
+        "Segurança básica"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Administração, arquivo e redação oficial",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-30",
+       "horas": 20,
+       "tarefas": [
+        "Organização, atendimento ao público",
+        "Arquivologia e protocolo",
+        "Redação oficial"
+       ],
+       "fontes": [
+        {
+         "nome": "Manual de Redação da Presidência",
+         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito e legislação local",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-06",
+       "horas": 20,
+       "tarefas": [
+        "Princípios da administração (art. 37)",
+        "Estatuto do servidor e lei orgânica"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Conhecimentos gerais",
+       "inicio": "2027-02-07",
+       "fim": "2027-02-10",
+       "horas": 10,
+       "tarefas": [
+        "História, geografia e economia do município e do estado",
+        "Atualidades dos últimos 6 meses"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo Idecan",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
+       "horas": 19,
+       "tarefas": [
+        "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-18",
+       "fim": "2027-02-20",
+       "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    },
+    {
+     "perfil": "geral_sup",
+     "cargo": "Administrador",
+     "nome": "Superior em geral (Analista, Controlador, Advogado, outros)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Raciocínio lógico",
+      "Informática",
+      "Direito Constitucional e Administrativo",
+      "Administração pública",
+      "Legislação do órgão",
+      "Conhecimentos específicos do cargo (edital)"
+     ],
+     "totalHoras": 195,
+     "horasSemana": 24.8,
+     "referencia": "até a prova em 21/fev/2027, começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português e raciocínio lógico",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 45,
+       "tarefas": [
+        "Interpretação e gramática",
+        "Lógica e matemática básica",
+        "150 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Constitucional e Administrativo",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-21",
+       "horas": 45,
+       "tarefas": [
+        "Organização do Estado, art. 37 a 41",
+        "Atos, licitações (14.133) e improbidade"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Específicas do cargo",
+       "inicio": "2027-01-22",
+       "fim": "2027-02-04",
+       "horas": 50,
+       "tarefas": [
+        "Listar o conteúdo específico do edital",
+        "Estudar pela ordem do que mais cai na banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática e legislação do órgão",
+       "inicio": "2027-02-05",
+       "fim": "2027-02-10",
+       "horas": 20,
+       "tarefas": [
+        "Office e segurança",
+        "Regimento ou lei orgânica do órgão"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Simulados no estilo Idecan",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-17",
+       "horas": 24,
+       "tarefas": [
+        "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-18",
+       "fim": "2027-02-20",
+       "horas": 11,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdc76c6",
+   "nome": "Prefeitura de Campina Grande",
+   "uf": "PB",
+   "cidade": "Campina Grande",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "seg"
+   ],
+   "cargos": [
+    "Agente de Trânsito"
+   ],
+   "banca": "Idecan",
+   "bancaFormato": "Múltipla escolha, 4 ou 5 alternativas",
+   "bancaDicas": [
+    "Cobrança próxima da lei seca",
+    "Legislação local tem peso"
+   ],
+   "bancaProvas": "https://idecan.org.br/",
+   "nivel": "Superior",
+   "vagas": "40 vagas",
+   "salario": "até R$ 3.170,83",
+   "salarioMax": 3170,
+   "inscricoes": "Reaberto até 20/01/2027",
+   "prazo": "2027-01-20",
+   "prova": "2027-02-28",
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "Prefeitura de Campina Grande - PB reabre inscrições de concurso público para Agente de Trânsito",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-de-concurso-publico-para-agente-de-transito"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "seg_med",
+     "cargo": "Agente de Trânsito",
+     "nome": "Segurança de nível médio (Soldado, Guarda, Agente de Trânsito)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática",
+      "Noções de Direito Constitucional (art. 5º e 144)",
+      "Noções de Direito Penal e Direitos Humanos",
+      "Estatuto da corporação ou do município",
+      "História e geografia do estado",
+      "Redação (PM)",
+      "TAF"
+     ],
+     "totalHoras": 189,
+     "horasSemana": 21.3,
+     "referencia": "até a prova em 28/fev/2027, começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 40,
+       "tarefas": [
+        "Interpretação de texto",
+        "Gramática: concordância, crase, pontuação",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-19",
+       "horas": 30,
+       "tarefas": [
+        "Porcentagem, regra de três, frações",
+        "Lógica básica e sequências",
+        "100 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-20",
+       "fim": "2027-01-24",
+       "horas": 15,
+       "tarefas": [
+        "Windows, Office, internet e e-mail",
+        "Segurança básica: vírus, backup, senhas"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito",
+       "inicio": "2027-01-25",
+       "fim": "2027-02-04",
+       "horas": 35,
+       "tarefas": [
+        "Art. 5º e art. 144 da Constituição",
+        "Crimes contra a pessoa e o patrimônio (noções)",
+        "Direitos Humanos e uso da força"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "Código Penal",
+         "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Legislação da corporação e do estado",
+       "inicio": "2027-02-05",
+       "fim": "2027-02-11",
+       "horas": 20,
+       "tarefas": [
+        "Estatuto e regulamento citados no edital",
+        "História e geografia do estado"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Redação e TAF",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-16",
+       "horas": 15,
+       "tarefas": [
+        "1 redação por semana nas últimas 6 semanas",
+        "Treino físico 3x por semana desde o início"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo Idecan",
+       "inicio": "2027-02-17",
+       "fim": "2027-02-23",
+       "horas": 23,
+       "tarefas": [
+        "Fazer 2 provas anteriores da Idecan para cargo parecido, cronometradas",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-24",
+       "fim": "2027-02-27",
+       "horas": 11,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cff45ba",
+   "nome": "UEPB - Universidade Estadual da Paraíba",
+   "uf": "PB",
+   "cidade": "Paraíba (estado todo)",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm"
+   ],
+   "cargos": [
+    "Cargos gerais do edital"
+   ],
+   "banca": "CPCon/UEPB",
+   "bancaFormato": "Múltipla escolha, 5 alternativas",
+   "bancaDicas": [
+    "Banca da Paraíba, comum em prefeituras",
+    "Cobra legislação municipal e conhecimentos da PB"
+   ],
+   "bancaProvas": "https://cpcon.uepb.edu.br/",
+   "nivel": "Superior",
+   "vagas": "1 vaga",
+   "salario": "até R$ 4.815,68",
+   "salarioMax": 4815,
+   "inscricoes": "25/01 a 05/02/2027",
+   "prazo": "2027-02-05",
+   "prova": "2027-02-15",
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "UEPB - PB abre processo seletivo para professor substituto de Letras",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "geral_sup",
+     "cargo": "Cargos gerais do edital",
+     "nome": "Superior em geral (Analista, Controlador, Advogado, outros)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Raciocínio lógico",
+      "Informática",
+      "Direito Constitucional e Administrativo",
+      "Administração pública",
+      "Legislação do órgão",
+      "Conhecimentos específicos do cargo (edital)"
+     ],
+     "totalHoras": 195,
+     "horasSemana": 27.9,
+     "referencia": "até a prova em 15/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 27,9 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "etapas": [
+      {
+       "titulo": "Português e raciocínio lógico",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-07",
+       "horas": 45,
+       "tarefas": [
+        "Interpretação e gramática",
+        "Lógica e matemática básica",
+        "150 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Constitucional e Administrativo",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-19",
+       "horas": 45,
+       "tarefas": [
+        "Organização do Estado, art. 37 a 41",
+        "Atos, licitações (14.133) e improbidade"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Específicas do cargo",
+       "inicio": "2027-01-20",
+       "fim": "2027-01-31",
+       "horas": 50,
+       "tarefas": [
+        "Listar o conteúdo específico do edital",
+        "Estudar pela ordem do que mais cai na banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática e legislação do órgão",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-05",
+       "horas": 20,
+       "tarefas": [
+        "Office e segurança",
+        "Regimento ou lei orgânica do órgão"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Simulados no estilo CPCon/UEPB",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-11",
+       "horas": 24,
+       "tarefas": [
+        "Fazer 2 provas anteriores da CPCon/UEPB para cargo parecido, cronometradas",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-14",
+       "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
         "Nada de conteúdo novo na última semana",
@@ -2257,207 +3368,6 @@
        "inicio": "2027-03-27",
        "fim": "2027-03-31",
        "horas": 11,
-       "tarefas": [
-        "Revisar só caderno de erros e resumos",
-        "Nada de conteúdo novo na última semana",
-        "Conferir local de prova e documentos"
-       ],
-       "fontes": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cbf70cf",
-   "nome": "Secretaria de Educação e Esportes de Bonito",
-   "uf": "PE",
-   "cidade": "Pernambuco (estado todo)",
-   "st": "aberto",
-   "status": "Inscrições abertas",
-   "grupo": "agora",
-   "mes": "2026-12",
-   "areas": [
-    "adm"
-   ],
-   "cargos": [
-    "Agente Administrativo"
-   ],
-   "banca": "Banca a conferir",
-   "bancaFormato": "Banca ainda não identificada: confira no edital",
-   "bancaDicas": [
-    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
-    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
-   ],
-   "bancaProvas": null,
-   "nivel": "Fundamental / Médio / Superior",
-   "vagas": "221 vagas",
-   "salario": "até R$ 5.130,63",
-   "salarioMax": 5130,
-   "inscricoes": "22/12/2026",
-   "prazo": "2026-12-22",
-   "prova": null,
-   "previsao": null,
-   "previsaoTxt": null,
-   "estrutura": null,
-   "obs": "Secretaria de Educação e Esportes de Bonito - PE abre 221 vagas em diversas funções",
-   "novo": false,
-   "links": [
-    {
-     "nome": "Notícia e link do edital (PCI)",
-     "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-e-esportes-de-bonito-pe-abre-221-vagas-em-diversas-funcoes"
-    }
-   ],
-   "planos": [
-    {
-     "perfil": "adm_med",
-     "cargo": "Agente Administrativo",
-     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
-     "conteudo": [
-      "Língua Portuguesa",
-      "Matemática e raciocínio lógico",
-      "Informática (Office)",
-      "Noções de Administração e arquivologia",
-      "Redação oficial e atendimento",
-      "Noções de Direito Constitucional e Administrativo",
-      "Estatuto do servidor e lei orgânica",
-      "Conhecimentos gerais do município e do estado"
-     ],
-     "totalHoras": 153,
-     "horasSemana": 19.1,
-     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
-     "alerta": null,
-     "etapas": [
-      {
-       "titulo": "Português",
-       "inicio": "2026-12-28",
-       "fim": "2027-01-09",
-       "horas": 35,
-       "tarefas": [
-        "Interpretação e gramática",
-        "120 questões da banca"
-       ],
-       "fontes": [
-        {
-         "nome": "QConcursos (filtro por banca e cargo)",
-         "url": "https://www.qconcursos.com/",
-         "gratis": false
-        },
-        {
-         "nome": "PCI Concursos: provas anteriores",
-         "url": "https://www.pciconcursos.com.br/provas/",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Matemática e raciocínio lógico",
-       "inicio": "2027-01-10",
-       "fim": "2027-01-18",
-       "horas": 25,
-       "tarefas": [
-        "Porcentagem, regra de três, juros simples",
-        "Lógica e sequências"
-       ],
-       "fontes": [
-        {
-         "nome": "QConcursos (filtro por banca e cargo)",
-         "url": "https://www.qconcursos.com/",
-         "gratis": false
-        }
-       ]
-      },
-      {
-       "titulo": "Informática",
-       "inicio": "2027-01-19",
-       "fim": "2027-01-23",
-       "horas": 15,
-       "tarefas": [
-        "Word, Excel, internet e e-mail",
-        "Segurança básica"
-       ],
-       "fontes": [
-        {
-         "nome": "Cartilha de Segurança CERT.br",
-         "url": "https://cartilha.cert.br/",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Administração, arquivo e redação oficial",
-       "inicio": "2027-01-24",
-       "fim": "2027-01-31",
-       "horas": 20,
-       "tarefas": [
-        "Organização, atendimento ao público",
-        "Arquivologia e protocolo",
-        "Redação oficial"
-       ],
-       "fontes": [
-        {
-         "nome": "Manual de Redação da Presidência",
-         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Noções de Direito e legislação local",
-       "inicio": "2027-02-01",
-       "fim": "2027-02-07",
-       "horas": 20,
-       "tarefas": [
-        "Princípios da administração (art. 37)",
-        "Estatuto do servidor e lei orgânica"
-       ],
-       "fontes": [
-        {
-         "nome": "Constituição (Planalto)",
-         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
-         "gratis": true
-        }
-       ]
-      },
-      {
-       "titulo": "Conhecimentos gerais",
-       "inicio": "2027-02-08",
-       "fim": "2027-02-11",
-       "horas": 10,
-       "tarefas": [
-        "História, geografia e economia do município e do estado",
-        "Atualidades dos últimos 6 meses"
-       ],
-       "fontes": []
-      },
-      {
-       "titulo": "Simulados no estilo da banca",
-       "inicio": "2027-02-12",
-       "fim": "2027-02-18",
-       "horas": 19,
-       "tarefas": [
-        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
-        "Simulado completo a cada 15 dias, no horário da prova",
-        "Refazer os erros e anotar no caderno de erros"
-       ],
-       "fontes": [
-        {
-         "nome": "PCI Concursos: provas anteriores",
-         "url": "https://www.pciconcursos.com.br/provas/",
-         "gratis": true
-        },
-        {
-         "nome": "QConcursos (filtro por banca e cargo)",
-         "url": "https://www.qconcursos.com/",
-         "gratis": false
-        }
-       ]
-      },
-      {
-       "titulo": "Reta final",
-       "inicio": "2027-02-19",
-       "fim": "2027-02-21",
-       "horas": 9,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
         "Nada de conteúdo novo na última semana",
@@ -3282,6 +4192,183 @@
        "inicio": "2027-01-22",
        "fim": "2027-01-23",
        "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caee0e3",
+   "nome": "PGE - Procuradoria-Geral do Estado de Pernambuco",
+   "uf": "PE",
+   "cidade": "Pernambuco (estado todo)",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm"
+   ],
+   "cargos": [
+    "Procuradoria"
+   ],
+   "banca": "Banca a conferir",
+   "bancaFormato": "Banca ainda não identificada: confira no edital",
+   "bancaDicas": [
+    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
+    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
+   ],
+   "bancaProvas": null,
+   "nivel": "Superior",
+   "vagas": "26 vagas",
+   "salario": "até R$ 1.300,00",
+   "salarioMax": 1300,
+   "inscricoes": "28/12/2026",
+   "prazo": "2026-12-28",
+   "prova": "2027-02-14",
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "PGE - PE abre processo seletivo para estágio em Direito com 26 vagas",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/pge-pe-abre-processo-seletivo-para-estagio-em-direito-com-26-vagas"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "geral_sup",
+     "cargo": "Procuradoria",
+     "nome": "Superior em geral (Analista, Controlador, Advogado, outros)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Raciocínio lógico",
+      "Informática",
+      "Direito Constitucional e Administrativo",
+      "Administração pública",
+      "Legislação do órgão",
+      "Conhecimentos específicos do cargo (edital)"
+     ],
+     "totalHoras": 195,
+     "horasSemana": 28.4,
+     "referencia": "até a prova em 14/fev/2027, começando em 28/dez",
+     "alerta": "Para cobrir tudo seriam 28,4 h por semana. Se não der, faça as etapas 1 e 2, os simulados e a reta final, e passe rápido pelo resto.",
+     "etapas": [
+      {
+       "titulo": "Português e raciocínio lógico",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-07",
+       "horas": 45,
+       "tarefas": [
+        "Interpretação e gramática",
+        "Lógica e matemática básica",
+        "150 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Constitucional e Administrativo",
+       "inicio": "2027-01-08",
+       "fim": "2027-01-18",
+       "horas": 45,
+       "tarefas": [
+        "Organização do Estado, art. 37 a 41",
+        "Atos, licitações (14.133) e improbidade"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Específicas do cargo",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-30",
+       "horas": 50,
+       "tarefas": [
+        "Listar o conteúdo específico do edital",
+        "Estudar pela ordem do que mais cai na banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática e legislação do órgão",
+       "inicio": "2027-01-31",
+       "fim": "2027-02-04",
+       "horas": 20,
+       "tarefas": [
+        "Office e segurança",
+        "Regimento ou lei orgânica do órgão"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-02-05",
+       "fim": "2027-02-10",
+       "horas": 24,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-11",
+       "fim": "2027-02-13",
+       "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
         "Nada de conteúdo novo na última semana",
@@ -4121,6 +5208,207 @@
    ]
   },
   {
+   "id": "c784400",
+   "nome": "Prefeitura do Paulista",
+   "uf": "PE",
+   "cidade": "Paulista",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm"
+   ],
+   "cargos": [
+    "Cargos gerais do edital"
+   ],
+   "banca": "Banca a conferir",
+   "bancaFormato": "Banca ainda não identificada: confira no edital",
+   "bancaDicas": [
+    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
+    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
+   ],
+   "bancaProvas": null,
+   "nivel": "Ensino Médio",
+   "vagas": "100 vagas",
+   "salario": "até R$ 1.800,00",
+   "salarioMax": 1800,
+   "inscricoes": "29/12/2026",
+   "prazo": "2026-12-29",
+   "prova": null,
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "Prefeitura do Paulista - PE abre seleção com 100 vagas para apoio escolar",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-abre-selecao-com-100-vagas-para-apoio-escolar"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "adm_med",
+     "cargo": "Cargos gerais do edital",
+     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática (Office)",
+      "Noções de Administração e arquivologia",
+      "Redação oficial e atendimento",
+      "Noções de Direito Constitucional e Administrativo",
+      "Estatuto do servidor e lei orgânica",
+      "Conhecimentos gerais do município e do estado"
+     ],
+     "totalHoras": 153,
+     "horasSemana": 19.1,
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 35,
+       "tarefas": [
+        "Interpretação e gramática",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
+       "horas": 25,
+       "tarefas": [
+        "Porcentagem, regra de três, juros simples",
+        "Lógica e sequências"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
+       "horas": 15,
+       "tarefas": [
+        "Word, Excel, internet e e-mail",
+        "Segurança básica"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Administração, arquivo e redação oficial",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
+       "horas": 20,
+       "tarefas": [
+        "Organização, atendimento ao público",
+        "Arquivologia e protocolo",
+        "Redação oficial"
+       ],
+       "fontes": [
+        {
+         "nome": "Manual de Redação da Presidência",
+         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito e legislação local",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
+       "horas": 20,
+       "tarefas": [
+        "Princípios da administração (art. 37)",
+        "Estatuto do servidor e lei orgânica"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Conhecimentos gerais",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
+       "horas": 10,
+       "tarefas": [
+        "História, geografia e economia do município e do estado",
+        "Atualidades dos últimos 6 meses"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
+       "horas": 19,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
+       "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "c42c193",
    "nome": "AESGA - Autarquia do Ensino Superior de Garanhuns",
    "uf": "PE",
@@ -4553,18 +5841,219 @@
    "vagas": "107 vagas",
    "salario": "até R$ 2.026,49",
    "salarioMax": 2026,
-   "inscricoes": "23/12/2026 a 05/01/2027",
+   "inscricoes": "05/01/2027",
    "prazo": "2027-01-05",
    "prova": null,
    "previsao": null,
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "Prefeitura de Orocó - PE abre seleção com 107 vagas para a Educação",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-oroco-pe-abre-selecao-com-107-vagas-para-a-educacao"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "adm_med",
+     "cargo": "Cargos gerais do edital",
+     "nome": "Administrativo de nível médio (Assistente, Auxiliar, Agente)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Matemática e raciocínio lógico",
+      "Informática (Office)",
+      "Noções de Administração e arquivologia",
+      "Redação oficial e atendimento",
+      "Noções de Direito Constitucional e Administrativo",
+      "Estatuto do servidor e lei orgânica",
+      "Conhecimentos gerais do município e do estado"
+     ],
+     "totalHoras": 153,
+     "horasSemana": 19.1,
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 35,
+       "tarefas": [
+        "Interpretação e gramática",
+        "120 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Matemática e raciocínio lógico",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-18",
+       "horas": 25,
+       "tarefas": [
+        "Porcentagem, regra de três, juros simples",
+        "Lógica e sequências"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática",
+       "inicio": "2027-01-19",
+       "fim": "2027-01-23",
+       "horas": 15,
+       "tarefas": [
+        "Word, Excel, internet e e-mail",
+        "Segurança básica"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Administração, arquivo e redação oficial",
+       "inicio": "2027-01-24",
+       "fim": "2027-01-31",
+       "horas": 20,
+       "tarefas": [
+        "Organização, atendimento ao público",
+        "Arquivologia e protocolo",
+        "Redação oficial"
+       ],
+       "fontes": [
+        {
+         "nome": "Manual de Redação da Presidência",
+         "url": "https://www.gov.br/planalto/pt-br/centrais-de-conteudo/publicacoes/manual-de-redacao-da-presidencia-da-republica",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Noções de Direito e legislação local",
+       "inicio": "2027-02-01",
+       "fim": "2027-02-07",
+       "horas": 20,
+       "tarefas": [
+        "Princípios da administração (art. 37)",
+        "Estatuto do servidor e lei orgânica"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Conhecimentos gerais",
+       "inicio": "2027-02-08",
+       "fim": "2027-02-11",
+       "horas": 10,
+       "tarefas": [
+        "História, geografia e economia do município e do estado",
+        "Atualidades dos últimos 6 meses"
+       ],
+       "fontes": []
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
+       "horas": 19,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
+       "horas": 9,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cf2561e",
+   "nome": "Secretaria Municipal de Saúde de Casinhas",
+   "uf": "PE",
+   "cidade": "Pernambuco (estado todo)",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm"
+   ],
+   "cargos": [
+    "Cargos gerais do edital"
+   ],
+   "banca": "Banca a conferir",
+   "bancaFormato": "Banca ainda não identificada: confira no edital",
+   "bancaDicas": [
+    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
+    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
+   ],
+   "bancaProvas": null,
+   "nivel": "Técnico / Superior",
+   "vagas": "23 vagas",
+   "salario": "até R$ 2.200,00 por plantão",
+   "salarioMax": 2200,
+   "inscricoes": "05/01/2027",
+   "prazo": "2027-01-05",
+   "prova": null,
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "Prefeitura de Casinhas - PE abre 23 vagas para profissionais de saúde de níveis técnico e superior",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-casinhas-pe-abre-23-vagas-para-profissionais-de-saude-de-niveis-tecnico-e-superior"
     }
    ],
    "planos": [
@@ -4931,7 +6420,7 @@
    "vagas": "50 vagas",
    "salario": "Conferir no edital",
    "salarioMax": 0,
-   "inscricoes": "23/12/2026 a 08/01/2027",
+   "inscricoes": "08/01/2027",
    "prazo": "2027-01-08",
    "prova": null,
    "previsao": null,
