@@ -1,56 +1,10 @@
 {
- "gerado_em": "2026-12-23T13:15",
+ "gerado_em": "2026-12-24T13:06",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/pmpb-pb-abre-concurso-publico-para-o-quadro-de-oficiais-com-30-vagas",
-   "titulo": "PMPB - PB abre concurso público para o Quadro de Oficiais com 30 vagas",
-   "orgao": "PMPB - Polícia Militar do Estado da Paraíba",
-   "vagas": "30 vagas até R$ 8.745,75",
-   "cargos": "Oficial do Quadro de Oficiais do Estado-Maior",
-   "nivel": "Superior",
-   "prazo_txt": "23/12/2026",
-   "prazo": "2026-12-23",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "geral_sup": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-goiana-pe-abre-selecao-com-454-vagas-e-salarios-de-ate-4750",
-   "titulo": "Secretaria Municipal de Saúde de Goiana - PE abre seleção com 454 vagas e salários de até R$ 4.750,00",
-   "orgao": "Secretaria Municipal de Saúde de Goiana",
-   "vagas": "209 vagas + 245 CR até R$ 4.750,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Médio / Técnico / Superior",
-   "prazo_txt": "23/12/2026",
-   "prazo": "2026-12-23",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "fis": "Fisioterapeuta"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "fis"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
@@ -154,17 +108,17 @@
    "prazo_txt": "28/12/2026",
    "prazo": "2026-12-28",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-14",
    "perfis": {
     "geral_sup": "Procuradoria"
    },
-   "prova": "2027-02-14",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -207,17 +161,17 @@
    "prazo_txt": "29/12/2026",
    "prazo": "2026-12-29",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -345,17 +299,17 @@
    "prazo_txt": "05/01/2027",
    "prazo": "2027-01-05",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -531,6 +485,29 @@
   },
   {
    "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-petrolandia-pe-abre-selecao-para-professores-com-150-vagas",
+   "titulo": "Secretaria de Educação de Petrolândia - PE abre seleção para professores com 150 vagas",
+   "orgao": "Secretaria Municipal de Educação de Petrolândia",
+   "vagas": "150 vagas até R$ 3.847,97",
+   "cargos": "Professor",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "10/01/2027",
+   "prazo": "2027-01-10",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": "2027-01-15",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/univasf-pe-abre-processo-seletivo-com-18-vagas-para-professor-regente-em-diversas-areas",
    "titulo": "Univasf - PE abre processo seletivo com 18 vagas para professor regente em diversas áreas",
    "orgao": "Univasf - Universidade Federal do Vale do São Francisco",
@@ -703,17 +680,17 @@
    "prazo_txt": "Reaberto até 20/01/2027",
    "prazo": "2027-01-20",
    "st": "aberto",
-   "lida": true,
    "banca": "Idecan",
+   "prova": "2027-02-28",
    "perfis": {
     "seg_med": "Guarda Civil Municipal"
    },
-   "prova": "2027-02-28",
+   "lida": true,
    "local": true,
    "areas": [
     "seg"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -726,20 +703,20 @@
    "prazo_txt": "Reaberto até 20/01/2027",
    "prazo": "2027-01-20",
    "st": "aberto",
-   "lida": true,
    "banca": "Idecan",
+   "prova": "2027-02-21",
    "perfis": {
     "fis": "Fisioterapeuta do Trabalho",
     "adm_med": "Agente Administrativo",
     "geral_sup": "Administrador"
    },
-   "prova": "2027-02-21",
+   "lida": true,
    "local": true,
    "areas": [
     "adm",
     "fis"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -752,17 +729,17 @@
    "prazo_txt": "Reaberto até 20/01/2027",
    "prazo": "2027-01-20",
    "st": "aberto",
-   "lida": true,
    "banca": "Idecan",
+   "prova": "2027-02-28",
    "perfis": {
     "seg_med": "Agente de Trânsito"
    },
-   "prova": "2027-02-28",
+   "lida": true,
    "local": true,
    "areas": [
     "seg"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -775,17 +752,17 @@
    "prazo_txt": "25/01 a 05/02/2027",
    "prazo": "2027-02-05",
    "st": "aberto",
-   "lida": true,
    "banca": "CPCon/UEPB",
+   "prova": "2027-02-15",
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": "2027-02-15",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
