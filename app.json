@@ -1,7 +1,7 @@
 {
- "geradoEm": "2026-12-24T13:06",
+ "geradoEm": "2026-12-25T13:12",
  "curadoria": "2026-10-22",
- "varredura": "2026-12-24T13:06",
+ "varredura": "2026-12-25T13:12",
  "inicioPlano": "2026-12-28",
  "grupos": [
   {
@@ -7496,7 +7496,7 @@
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "Secretaria de Educação de Petrolândia - PE abre seleção para professores com 150 vagas",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
@@ -8006,6 +8006,183 @@
        "titulo": "Reta final",
        "inicio": "2027-02-25",
        "fim": "2027-02-27",
+       "horas": 11,
+       "tarefas": [
+        "Revisar só caderno de erros e resumos",
+        "Nada de conteúdo novo na última semana",
+        "Conferir local de prova e documentos"
+       ],
+       "fontes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ca97a56",
+   "nome": "AEB - Autarquia Educacional de Belo Jardim",
+   "uf": "PE",
+   "cidade": "Pernambuco (estado todo)",
+   "st": "aberto",
+   "status": "Inscrições abertas",
+   "grupo": "agora",
+   "mes": "2026-12",
+   "areas": [
+    "adm"
+   ],
+   "cargos": [
+    "Cargos gerais do edital"
+   ],
+   "banca": "Banca a conferir",
+   "bancaFormato": "Banca ainda não identificada: confira no edital",
+   "bancaDicas": [
+    "Assim que souber a banca, faça 2 provas anteriores dela para pegar o estilo",
+    "Bancas pequenas de prefeitura costumam cobrar lei seca e legislação municipal"
+   ],
+   "bancaProvas": null,
+   "nivel": "Superior",
+   "vagas": "2 vagas + CR até R$ 31,67 por hora-aula",
+   "salario": "Conferir no edital",
+   "salarioMax": 0,
+   "inscricoes": "13/01/2027",
+   "prazo": "2027-01-13",
+   "prova": null,
+   "previsao": null,
+   "previsaoTxt": null,
+   "estrutura": null,
+   "obs": "AEB de Belo Jardim - PE abre vagas para professores do magistério superior em diversas áreas",
+   "novo": true,
+   "links": [
+    {
+     "nome": "Notícia e link do edital (PCI)",
+     "url": "https://www.pciconcursos.com.br/noticias/aeb-de-belo-jardim-pe-abre-vagas-para-professores-do-magisterio-superior-em-diversas-areas"
+    }
+   ],
+   "planos": [
+    {
+     "perfil": "geral_sup",
+     "cargo": "Cargos gerais do edital",
+     "nome": "Superior em geral (Analista, Controlador, Advogado, outros)",
+     "conteudo": [
+      "Língua Portuguesa",
+      "Raciocínio lógico",
+      "Informática",
+      "Direito Constitucional e Administrativo",
+      "Administração pública",
+      "Legislação do órgão",
+      "Conhecimentos específicos do cargo (edital)"
+     ],
+     "totalHoras": 195,
+     "horasSemana": 24.4,
+     "referencia": "em 8 semanas (prova sem data: ajuste quando sair o edital), começando em 28/dez",
+     "alerta": null,
+     "etapas": [
+      {
+       "titulo": "Português e raciocínio lógico",
+       "inicio": "2026-12-28",
+       "fim": "2027-01-09",
+       "horas": 45,
+       "tarefas": [
+        "Interpretação e gramática",
+        "Lógica e matemática básica",
+        "150 questões da banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        },
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Constitucional e Administrativo",
+       "inicio": "2027-01-10",
+       "fim": "2027-01-22",
+       "horas": 45,
+       "tarefas": [
+        "Organização do Estado, art. 37 a 41",
+        "Atos, licitações (14.133) e improbidade"
+       ],
+       "fontes": [
+        {
+         "nome": "Constituição (Planalto)",
+         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Específicas do cargo",
+       "inicio": "2027-01-23",
+       "fim": "2027-02-05",
+       "horas": 50,
+       "tarefas": [
+        "Listar o conteúdo específico do edital",
+        "Estudar pela ordem do que mais cai na banca"
+       ],
+       "fontes": [
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Informática e legislação do órgão",
+       "inicio": "2027-02-06",
+       "fim": "2027-02-11",
+       "horas": 20,
+       "tarefas": [
+        "Office e segurança",
+        "Regimento ou lei orgânica do órgão"
+       ],
+       "fontes": [
+        {
+         "nome": "Cartilha de Segurança CERT.br",
+         "url": "https://cartilha.cert.br/",
+         "gratis": true
+        }
+       ]
+      },
+      {
+       "titulo": "Simulados no estilo da banca",
+       "inicio": "2027-02-12",
+       "fim": "2027-02-18",
+       "horas": 24,
+       "tarefas": [
+        "Descobrir a banca no edital e fazer 2 provas anteriores dela",
+        "Simulado completo a cada 15 dias, no horário da prova",
+        "Refazer os erros e anotar no caderno de erros"
+       ],
+       "fontes": [
+        {
+         "nome": "PCI Concursos: provas anteriores",
+         "url": "https://www.pciconcursos.com.br/provas/",
+         "gratis": true
+        },
+        {
+         "nome": "QConcursos (filtro por banca e cargo)",
+         "url": "https://www.qconcursos.com/",
+         "gratis": false
+        }
+       ]
+      },
+      {
+       "titulo": "Reta final",
+       "inicio": "2027-02-19",
+       "fim": "2027-02-21",
        "horas": 11,
        "tarefas": [
         "Revisar só caderno de erros e resumos",
