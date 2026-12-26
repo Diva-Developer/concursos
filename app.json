@@ -1,7 +1,7 @@
 {
- "geradoEm": "2026-12-25T13:12",
+ "geradoEm": "2026-12-26T12:29",
  "curadoria": "2026-10-22",
- "varredura": "2026-12-25T13:12",
+ "varredura": "2026-12-26T12:29",
  "inicioPlano": "2026-12-28",
  "grupos": [
   {
@@ -8051,7 +8051,7 @@
    "previsaoTxt": null,
    "estrutura": null,
    "obs": "AEB de Belo Jardim - PE abre vagas para professores do magistério superior em diversas áreas",
-   "novo": true,
+   "novo": false,
    "links": [
     {
      "nome": "Notícia e link do edital (PCI)",
