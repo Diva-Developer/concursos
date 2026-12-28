@@ -1,56 +1,10 @@
 {
- "gerado_em": "2026-12-27T12:50",
+ "gerado_em": "2026-12-28T16:43",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-picui-pb-abre-concurso-publico-com-salarios-de-ate-3900",
-   "titulo": "Câmara de Picuí - PB abre concurso público com salários de até R$ 3.900,00",
-   "orgao": "Câmara de Picuí",
-   "vagas": "7 vagas até R$ 3.900,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio",
-   "prazo_txt": "27/12/2026",
-   "prazo": "2026-12-27",
-   "st": "aberto",
-   "banca": null,
-   "prova": "2027-02-14",
-   "perfis": {
-    "seg_med": "Vigilante"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "seg"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude",
-   "titulo": "IFPE - PE abre processo seletivo para professores no Projeto Pronasci Juventude",
-   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
-   "vagas": "Cadastro de reserva, bolsa de R$ 50,00 por hora",
-   "cargos": "Professor",
-   "nivel": "Técnico / Superior",
-   "prazo_txt": "27/12/2026",
-   "prazo": "2026-12-27",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Assistente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PE",
    "url": "https://www.pciconcursos.com.br/noticias/camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas",
@@ -396,7 +350,7 @@
    "vagas": "279 vagas até R$ 2.800,00",
    "cargos": "Vários Cargos",
    "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "28/12/2026 a 08/01/2027",
+   "prazo_txt": "08/01/2027",
    "prazo": "2027-01-08",
    "st": "aberto",
    "banca": null,
@@ -436,6 +390,29 @@
     "fis"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-medica",
+   "titulo": "Secretaria Municipal de Saúde de Piancó - PB abre 15 vagas para residência médica",
+   "orgao": "Secretaria Municipal de Saúde de Piancó",
+   "vagas": "15 vagas até R$ 10.000,00",
+   "cargos": "Residência Médica",
+   "nivel": "Superior",
+   "prazo_txt": "08/01/2027",
+   "prazo": "2027-01-08",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "prova": "2027-01-24",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PB",
@@ -560,7 +537,7 @@
    "vagas": "1 vaga",
    "cargos": "Professor substituto",
    "nivel": "Superior",
-   "prazo_txt": "28/12/2026 a 11/01/2027",
+   "prazo_txt": "11/01/2027",
    "prazo": "2027-01-11",
    "st": "aberto",
    "banca": null,
@@ -668,6 +645,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/ufpe-prorroga-inscricoes-de-concurso-para-docente-na-area-de-eletromagnetismo-fotonica",
+   "titulo": "UFPE prorroga inscrições de concurso para docente na área de Eletromagnetismo/Fotônica",
+   "orgao": "UFPE - Universidade Federal de Pernambuco",
+   "vagas": "1 vaga até R$ 26.326,81",
+   "cargos": "Professor Titular-Livre do Magistério Superior",
+   "nivel": "Superior",
+   "prazo_txt": "Prorrogado até 15/01/2027",
+   "prazo": "2027-01-15",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PB",
@@ -818,8 +818,8 @@
    "vagas": "1000 vagas até R$ 2.505,10",
    "cargos": "Militar da ativa",
    "nivel": "Ensino Médio",
-   "prazo_txt": "25/01 a 24/02/2027",
-   "prazo": "2027-02-24",
+   "prazo_txt": "Prorrogado de 25/01 a 08/03/2027",
+   "prazo": "2027-03-08",
    "st": "aberto",
    "banca": "Marinha do Brasil",
    "prova": "2027-04-25",
