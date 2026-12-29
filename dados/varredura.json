@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T03:04",
+ "gerado_em": "2026-12-29T13:55",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -263,29 +263,6 @@
     "adm",
     "fis",
     "seg"
-   ],
-   "novo": false
-  },
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-abre-279-vagas-na-area-da-educacao",
-   "titulo": "Prefeitura de Glória do Goitá - PE abre 279 vagas na área da educação",
-   "orgao": "Prefeitura de Glória do Goitá",
-   "vagas": "279 vagas até R$ 2.800,00",
-   "cargos": "Vários Cargos",
-   "nivel": "Fundamental / Médio / Superior",
-   "prazo_txt": "08/01/2027",
-   "prazo": "2027-01-08",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Agente Administrativo"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
    ],
    "novo": false
   },
