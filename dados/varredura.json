@@ -1,33 +1,10 @@
 {
- "gerado_em": "2026-12-29T13:55",
+ "gerado_em": "2026-12-30T16:16",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
  ],
  "itens": [
-  {
-   "uf": "PE",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-abre-selecao-com-100-vagas-para-apoio-escolar",
-   "titulo": "Prefeitura do Paulista - PE abre seleção com 100 vagas para apoio escolar",
-   "orgao": "Prefeitura do Paulista",
-   "vagas": "100 vagas até R$ 1.800,00",
-   "cargos": "Profissional de Apoio Escolar",
-   "nivel": "Ensino Médio",
-   "prazo_txt": "29/12/2026",
-   "prazo": "2026-12-29",
-   "st": "aberto",
-   "banca": null,
-   "prova": null,
-   "perfis": {
-    "adm_med": "Cargos gerais do edital"
-   },
-   "lida": true,
-   "local": true,
-   "areas": [
-    "adm"
-   ],
-   "novo": false
-  },
   {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-santa-luzia-pb-abre-vagas-para-gestor-escolar",
@@ -50,6 +27,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-prorroga-inscricoes-de-selecao-com-100-vagas-para-apoio-escolar",
+   "titulo": "Prefeitura do Paulista - PE prorroga inscrições de seleção com 100 vagas para apoio escolar",
+   "orgao": "Prefeitura do Paulista",
+   "vagas": "100 vagas até R$ 1.800,00",
+   "cargos": "Profissional de Apoio Escolar",
+   "nivel": "Ensino Médio",
+   "prazo_txt": "Prorrogado até 03/01/2027",
+   "prazo": "2027-01-03",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -96,6 +96,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapororoca-pb-abre-processo-seletivo-para-professores-com-salario-de-4046",
+   "titulo": "Prefeitura de Itapororoca - PB abre processo seletivo para professores com salário de R$ 4.046,60",
+   "orgao": "Prefeitura de Itapororoca",
+   "vagas": "Vagas até R$ 4.046,60",
+   "cargos": "Professor Pedagogo, Professor de Sala de Recursos Multifuncionais, Professor do Ensino Fundamental",
+   "nivel": "Superior",
+   "prazo_txt": "04/01/2027",
+   "prazo": "2027-01-04",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -316,6 +339,29 @@
    "novo": false
   },
   {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carnaiba-pe-abre-selecao-com-90-vagas-para-professores",
+   "titulo": "Prefeitura de Carnaíba - PE abre seleção com 90 vagas para professores",
+   "orgao": "Prefeitura de Carnaíba",
+   "vagas": "90 vagas até R$ 5.130,63",
+   "cargos": "Professor",
+   "nivel": "Médio / Superior",
+   "prazo_txt": "10/01/2027",
+   "prazo": "2027-01-10",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Cargos gerais do edital"
+   },
+   "prova": "2027-01-17",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
+  },
+  {
    "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis",
    "titulo": "Prefeitura de Santa Luzia - PB abre concurso público com 168 vagas em diversos níveis",
@@ -452,6 +498,29 @@
     "adm"
    ],
    "novo": false
+  },
+  {
+   "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaporanga-pb-abre-selecao-com-47-vagas-para-professores",
+   "titulo": "Prefeitura de Itaporanga - PB abre seleção com 47 vagas para professores",
+   "orgao": "Prefeitura de Itaporanga",
+   "vagas": "47 vagas",
+   "cargos": "Professor",
+   "nivel": "Superior",
+   "prazo_txt": "06 a 12/01/2027",
+   "prazo": "2027-01-12",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "geral_sup": "Cargos gerais do edital"
+   },
+   "prova": "2027-01-21",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PE",
@@ -664,6 +733,30 @@
     "seg"
    ],
    "novo": false
+  },
+  {
+   "uf": "PE",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-timbauba-pe-abre-concurso-publico-com-salarios-de-ate-3000",
+   "titulo": "Câmara de Timbaúba - PE abre concurso público com salários de até R$ 3.000,00",
+   "orgao": "Câmara de Timbaúba",
+   "vagas": "5 vagas até R$ 3.000,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Médio / Técnico / Superior",
+   "prazo_txt": "26/01/2027",
+   "prazo": "2027-01-26",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "adm_med": "Agente Administrativo",
+    "geral_sup": "Assessor Jurídico"
+   },
+   "prova": "2027-02-14",
+   "local": true,
+   "areas": [
+    "adm"
+   ],
+   "novo": true
   },
   {
    "uf": "PB",
