@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T16:16",
+ "gerado_em": "2026-12-31T13:57",
  "fonte": "pciconcursos.com.br",
  "erros": [
   "previstos: HTTP Error 404: Not Found"
@@ -7,26 +7,26 @@
  "itens": [
   {
    "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-santa-luzia-pb-abre-vagas-para-gestor-escolar",
-   "titulo": "Secretaria Municipal de Educação de Santa Luzia - PB abre vagas para gestor escolar",
-   "orgao": "Secretaria Municipal de Educação de Santa Luzia",
-   "vagas": "7 vagas",
-   "cargos": "Gestor Escolar",
-   "nivel": "Superior",
-   "prazo_txt": "30/12/2026",
-   "prazo": "2026-12-30",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-picui-pb-reabre-inscricoes-de-concurso-publico-com-sete-vagas",
+   "titulo": "Câmara de Picuí - PB reabre inscrições de concurso público com sete vagas",
+   "orgao": "Câmara de Picuí",
+   "vagas": "7 vagas até R$ 3.900,00",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio",
+   "prazo_txt": "Reaberto até 03/01/2027",
+   "prazo": "2027-01-03",
    "st": "aberto",
-   "banca": null,
-   "prova": "2027-01-11",
-   "perfis": {
-    "geral_sup": "Cargos gerais do edital"
-   },
    "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Vigilante"
+   },
+   "prova": "2027-02-14",
    "local": true,
    "areas": [
-    "adm"
+    "seg"
    ],
-   "novo": false
+   "novo": true
   },
   {
    "uf": "PE",
@@ -39,17 +39,17 @@
    "prazo_txt": "Prorrogado até 03/01/2027",
    "prazo": "2027-01-03",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -108,17 +108,17 @@
    "prazo_txt": "04/01/2027",
    "prazo": "2027-01-04",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": null,
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": null,
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -191,8 +191,8 @@
   },
   {
    "uf": "PB",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
-   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+   "titulo": "Prefeitura de Gurjão - PB retifica concurso público com 42 vagas e salários de até R$ 6.400,00",
    "orgao": "Prefeitura de Gurjão",
    "vagas": "42 vagas até R$ 6.400,00",
    "cargos": "Vários Cargos",
@@ -200,21 +200,21 @@
    "prazo_txt": "07/01/2027",
    "prazo": "2027-01-07",
    "st": "aberto",
+   "lida": true,
    "banca": null,
-   "prova": "2027-02-21",
    "perfis": {
     "seg_med": "Vigilante",
     "ti_sup": "Analista de Tecnologia da Informação",
     "adm_med": "Agente Administrativo"
    },
-   "lida": true,
+   "prova": "2027-02-21",
    "local": true,
    "areas": [
     "adm",
     "seg",
     "ti"
    ],
-   "novo": false
+   "novo": true
   },
   {
    "uf": "PE",
@@ -317,6 +317,33 @@
   },
   {
    "uf": "PB",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-pb-abre-processo-seletivo-para-cadastro-de-reserva-em-diversos-cargos",
+   "titulo": "Prefeitura de São Francisco - PB abre processo seletivo para cadastro de reserva em diversos cargos",
+   "orgao": "Prefeitura de São Francisco",
+   "vagas": "Cadastro reserva até R$ 2.540,92",
+   "cargos": "Vários Cargos",
+   "nivel": "Fundamental / Médio / Superior",
+   "prazo_txt": "07 a 08/01/2027",
+   "prazo": "2027-01-08",
+   "st": "aberto",
+   "lida": true,
+   "banca": null,
+   "perfis": {
+    "seg_med": "Vigilante",
+    "fis": "Fisioterapeuta",
+    "adm_med": "Agente Administrativo"
+   },
+   "prova": null,
+   "local": true,
+   "areas": [
+    "adm",
+    "fis",
+    "seg"
+   ],
+   "novo": true
+  },
+  {
+   "uf": "PB",
    "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-medica",
    "titulo": "Secretaria Municipal de Saúde de Piancó - PB abre 15 vagas para residência médica",
    "orgao": "Secretaria Municipal de Saúde de Piancó",
@@ -349,17 +376,17 @@
    "prazo_txt": "10/01/2027",
    "prazo": "2027-01-10",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-01-17",
    "perfis": {
     "adm_med": "Cargos gerais do edital"
    },
-   "prova": "2027-01-17",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
@@ -510,17 +537,17 @@
    "prazo_txt": "06 a 12/01/2027",
    "prazo": "2027-01-12",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-01-21",
    "perfis": {
     "geral_sup": "Cargos gerais do edital"
    },
-   "prova": "2027-01-21",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PE",
@@ -745,18 +772,18 @@
    "prazo_txt": "26/01/2027",
    "prazo": "2027-01-26",
    "st": "aberto",
-   "lida": true,
    "banca": null,
+   "prova": "2027-02-14",
    "perfis": {
     "adm_med": "Agente Administrativo",
     "geral_sup": "Assessor Jurídico"
    },
-   "prova": "2027-02-14",
+   "lida": true,
    "local": true,
    "areas": [
     "adm"
    ],
-   "novo": true
+   "novo": false
   },
   {
    "uf": "PB",
